@@ -1,0 +1,1353 @@
+Country_Code,Country,Region,Year,Poultry_KG_Cap
+ARG,Argentina,South America,1992,15.3251
+ARG,Argentina,South America,1993,18.4199
+ARG,Argentina,South America,1994,18.5023
+ARG,Argentina,South America,1995,20.1982
+ARG,Argentina,South America,1996,19.1327
+ARG,Argentina,South America,1997,19.93
+ARG,Argentina,South America,1998,23.1845
+ARG,Argentina,South America,1999,23.0416
+ARG,Argentina,South America,2000,22.1532
+ARG,Argentina,South America,2001,15.5105
+ARG,Argentina,South America,2002,16.2054
+ARG,Argentina,South America,2003,18.9783
+ARG,Argentina,South America,2004,21.2362
+ARG,Argentina,South America,2005,24.3188
+ARG,Argentina,South America,2006,25.3224
+ARG,Argentina,South America,2007,27.6178
+ARG,Argentina,South America,2008,29.1785
+ARG,Argentina,South America,2009,30.1628
+ARG,Argentina,South America,2010,33.7442
+ARG,Argentina,South America,2011,34.8106
+ARG,Argentina,South America,2012,33.0096
+ARG,Argentina,South America,2013,32.4383
+ARG,Argentina,South America,2014,33.1937
+ARG,Argentina,South America,2015,37.8558
+ARG,Argentina,South America,2016,37.5093
+ARG,Argentina,South America,2017,37.508
+ARG,Argentina,South America,2018,37.4989
+ARG,Argentina,South America,2019,37.54
+ARG,Argentina,South America,2020,37.7467
+ARG,Argentina,South America,2021,37.9241
+ARG,Argentina,South America,2022,38.0879
+ARG,Argentina,South America,2023,38.0473
+ARG,Argentina,South America,2024,38.0111
+AUS,Australia,Oceania,1992,22.0721
+AUS,Australia,Oceania,1993,23.2514
+AUS,Australia,Oceania,1994,23.9933
+AUS,Australia,Oceania,1995,23.5785
+AUS,Australia,Oceania,1996,24.0236
+AUS,Australia,Oceania,1997,25.2469
+AUS,Australia,Oceania,1998,27.1707
+AUS,Australia,Oceania,1999,27.4508
+AUS,Australia,Oceania,2000,29.1925
+AUS,Australia,Oceania,2001,28.7735
+AUS,Australia,Oceania,2002,31.9492
+AUS,Australia,Oceania,2003,30.8674
+AUS,Australia,Oceania,2004,32.3155
+AUS,Australia,Oceania,2005,33.5806
+AUS,Australia,Oceania,2006,35.0501
+AUS,Australia,Oceania,2007,34.6705
+AUS,Australia,Oceania,2008,33.2014
+AUS,Australia,Oceania,2009,33.5478
+AUS,Australia,Oceania,2010,37.6307
+AUS,Australia,Oceania,2011,39.4918
+AUS,Australia,Oceania,2012,40.3056
+AUS,Australia,Oceania,2013,40.1345
+AUS,Australia,Oceania,2014,40.8019
+AUS,Australia,Oceania,2015,41.2326
+AUS,Australia,Oceania,2016,43.5874
+AUS,Australia,Oceania,2017,44.4678
+AUS,Australia,Oceania,2018,45.1459
+AUS,Australia,Oceania,2019,45.5329
+AUS,Australia,Oceania,2020,45.7469
+AUS,Australia,Oceania,2021,45.817
+AUS,Australia,Oceania,2022,45.975
+AUS,Australia,Oceania,2023,46.0738
+AUS,Australia,Oceania,2024,46.2082
+BGD,Bangladesh,South Asia,1992,0.6898
+BGD,Bangladesh,South Asia,1993,0.7292
+BGD,Bangladesh,South Asia,1994,0.744
+BGD,Bangladesh,South Asia,1995,0.7654
+BGD,Bangladesh,South Asia,1996,0.8583
+BGD,Bangladesh,South Asia,1997,0.883
+BGD,Bangladesh,South Asia,1998,0.7672
+BGD,Bangladesh,South Asia,1999,0.7655
+BGD,Bangladesh,South Asia,2000,0.7508
+BGD,Bangladesh,South Asia,2001,0.7368
+BGD,Bangladesh,South Asia,2002,0.7429
+BGD,Bangladesh,South Asia,2003,0.8635
+BGD,Bangladesh,South Asia,2004,0.8872
+BGD,Bangladesh,South Asia,2005,0.9297
+BGD,Bangladesh,South Asia,2006,1.0876
+BGD,Bangladesh,South Asia,2007,1.1346
+BGD,Bangladesh,South Asia,2008,1.1278
+BGD,Bangladesh,South Asia,2009,1.1623
+BGD,Bangladesh,South Asia,2010,1.1782
+BGD,Bangladesh,South Asia,2011,1.1932
+BGD,Bangladesh,South Asia,2012,1.23
+BGD,Bangladesh,South Asia,2013,1.2319
+BGD,Bangladesh,South Asia,2014,1.2225
+BGD,Bangladesh,South Asia,2015,1.2244
+BGD,Bangladesh,South Asia,2016,1.2208
+BGD,Bangladesh,South Asia,2017,1.2319
+BGD,Bangladesh,South Asia,2018,1.252
+BGD,Bangladesh,South Asia,2019,1.2754
+BGD,Bangladesh,South Asia,2020,1.3002
+BGD,Bangladesh,South Asia,2021,1.3241
+BGD,Bangladesh,South Asia,2022,1.3536
+BGD,Bangladesh,South Asia,2023,1.3769
+BGD,Bangladesh,South Asia,2024,1.4103
+BRA,Brazil,South America,1992,14.1663
+BRA,Brazil,South America,1993,15.2031
+BRA,Brazil,South America,1994,16.1713
+BRA,Brazil,South America,1995,19.5609
+BRA,Brazil,South America,1996,18.5456
+BRA,Brazil,South America,1997,21.2558
+BRA,Brazil,South America,1998,22.3236
+BRA,Brazil,South America,1999,24.5926
+BRA,Brazil,South America,2000,25.8033
+BRA,Brazil,South America,2001,27.4521
+BRA,Brazil,South America,2002,29.2741
+BRA,Brazil,South America,2003,28.0138
+BRA,Brazil,South America,2004,28.9234
+BRA,Brazil,South America,2005,31.2874
+BRA,Brazil,South America,2006,31.5568
+BRA,Brazil,South America,2007,33.8899
+BRA,Brazil,South America,2008,35.708
+BRA,Brazil,South America,2009,35.2832
+BRA,Brazil,South America,2010,39.2693
+BRA,Brazil,South America,2011,40.7245
+BRA,Brazil,South America,2012,39.9074
+BRA,Brazil,South America,2013,37.8015
+BRA,Brazil,South America,2014,37.9548
+BRA,Brazil,South America,2015,39.3632
+BRA,Brazil,South America,2016,39.6
+BRA,Brazil,South America,2017,39.9046
+BRA,Brazil,South America,2018,39.8959
+BRA,Brazil,South America,2019,40.0484
+BRA,Brazil,South America,2020,40.0111
+BRA,Brazil,South America,2021,39.83
+BRA,Brazil,South America,2022,39.8808
+BRA,Brazil,South America,2023,39.8793
+BRA,Brazil,South America,2024,39.9516
+CAN,Canada,North America,1992,25.8582
+CAN,Canada,North America,1993,26.3987
+CAN,Canada,North America,1994,28.0337
+CAN,Canada,North America,1995,27.7886
+CAN,Canada,North America,1996,27.6161
+CAN,Canada,North America,1997,28.0483
+CAN,Canada,North America,1998,28.6064
+CAN,Canada,North America,1999,29.8
+CAN,Canada,North America,2000,31.2165
+CAN,Canada,North America,2001,32.325
+CAN,Canada,North America,2002,32.6151
+CAN,Canada,North America,2003,32.7513
+CAN,Canada,North America,2004,32.9192
+CAN,Canada,North America,2005,33.1292
+CAN,Canada,North America,2006,33.4616
+CAN,Canada,North America,2007,33.5926
+CAN,Canada,North America,2008,33.7576
+CAN,Canada,North America,2009,33.2511
+CAN,Canada,North America,2010,32.8554
+CAN,Canada,North America,2011,31.8289
+CAN,Canada,North America,2012,31.5428
+CAN,Canada,North America,2013,31.8845
+CAN,Canada,North America,2014,32.6861
+CAN,Canada,North America,2015,34.1066
+CAN,Canada,North America,2016,34.8168
+CAN,Canada,North America,2017,34.8913
+CAN,Canada,North America,2018,34.6685
+CAN,Canada,North America,2019,34.7592
+CAN,Canada,North America,2020,34.7377
+CAN,Canada,North America,2021,34.7938
+CAN,Canada,North America,2022,34.8637
+CAN,Canada,North America,2023,35.0513
+CAN,Canada,North America,2024,35.2632
+CHL,Chile,South America,1992,13.0376
+CHL,Chile,South America,1993,15.2642
+CHL,Chile,South America,1994,16.7973
+CHL,Chile,South America,1995,19.2814
+CHL,Chile,South America,1996,20.1722
+CHL,Chile,South America,1997,20.0191
+CHL,Chile,South America,1998,21.5409
+CHL,Chile,South America,1999,21.7937
+CHL,Chile,South America,2000,23.9572
+CHL,Chile,South America,2001,24.638
+CHL,Chile,South America,2002,23.607
+CHL,Chile,South America,2003,23.7214
+CHL,Chile,South America,2004,26.0464
+CHL,Chile,South America,2005,25.8589
+CHL,Chile,South America,2006,29.514
+CHL,Chile,South America,2007,30.4154
+CHL,Chile,South America,2008,28.6532
+CHL,Chile,South America,2009,27.451
+CHL,Chile,South America,2010,29.0143
+CHL,Chile,South America,2011,31.4627
+CHL,Chile,South America,2012,31.529
+CHL,Chile,South America,2013,32.0941
+CHL,Chile,South America,2014,31.707
+CHL,Chile,South America,2015,33.0463
+CHL,Chile,South America,2016,34.7499
+CHL,Chile,South America,2017,34.7957
+CHL,Chile,South America,2018,34.7612
+CHL,Chile,South America,2019,34.8135
+CHL,Chile,South America,2020,34.8163
+CHL,Chile,South America,2021,34.8509
+CHL,Chile,South America,2022,34.9303
+CHL,Chile,South America,2023,35.0344
+CHL,Chile,South America,2024,35.1379
+CHN,China,East Asia,1992,3.3407
+CHN,China,East Asia,1993,4.1786
+CHN,China,East Asia,1994,5.5055
+CHN,China,East Asia,1995,6.9641
+CHN,China,East Asia,1996,6.1601
+CHN,China,East Asia,1997,7.0806
+CHN,China,East Asia,1998,7.6236
+CHN,China,East Asia,1999,8.0237
+CHN,China,East Asia,2000,8.4554
+CHN,China,East Asia,2001,8.1847
+CHN,China,East Asia,2002,8.2067
+CHN,China,East Asia,2003,8.5312
+CHN,China,East Asia,2004,8.423
+CHN,China,East Asia,2005,8.9983
+CHN,China,East Asia,2006,9.2997
+CHN,China,East Asia,2007,9.9455
+CHN,China,East Asia,2008,10.5558
+CHN,China,East Asia,2009,10.8413
+CHN,China,East Asia,2010,10.9868
+CHN,China,East Asia,2011,11.1273
+CHN,China,East Asia,2012,11.7399
+CHN,China,East Asia,2013,11.8762
+CHN,China,East Asia,2014,11.4351
+CHN,China,East Asia,2015,11.76
+CHN,China,East Asia,2016,12.1435
+CHN,China,East Asia,2017,12.2728
+CHN,China,East Asia,2018,12.4012
+CHN,China,East Asia,2019,12.5635
+CHN,China,East Asia,2020,12.7219
+CHN,China,East Asia,2021,12.8761
+CHN,China,East Asia,2022,13.048
+CHN,China,East Asia,2023,13.2269
+CHN,China,East Asia,2024,13.4102
+COL,Colombia,South America,1992,10.2951
+COL,Colombia,South America,1993,11.0866
+COL,Colombia,South America,1994,12.2357
+COL,Colombia,South America,1995,13.3967
+COL,Colombia,South America,1996,11.3327
+COL,Colombia,South America,1997,10.4747
+COL,Colombia,South America,1998,11.9101
+COL,Colombia,South America,1999,11.5361
+COL,Colombia,South America,2000,11.6959
+COL,Colombia,South America,2001,13.6115
+COL,Colombia,South America,2002,14.4788
+COL,Colombia,South America,2003,14.8225
+COL,Colombia,South America,2004,15.0154
+COL,Colombia,South America,2005,16.1624
+COL,Colombia,South America,2006,17.7864
+COL,Colombia,South America,2007,19.1371
+COL,Colombia,South America,2008,20.6175
+COL,Colombia,South America,2009,20.5776
+COL,Colombia,South America,2010,20.851
+COL,Colombia,South America,2011,21.3712
+COL,Colombia,South America,2012,21.9432
+COL,Colombia,South America,2013,24.7778
+COL,Colombia,South America,2014,26.0549
+COL,Colombia,South America,2015,27.0594
+COL,Colombia,South America,2016,27.0397
+COL,Colombia,South America,2017,27.3
+COL,Colombia,South America,2018,27.5208
+COL,Colombia,South America,2019,27.7581
+COL,Colombia,South America,2020,28.0141
+COL,Colombia,South America,2021,28.2737
+COL,Colombia,South America,2022,28.5737
+COL,Colombia,South America,2023,28.865
+COL,Colombia,South America,2024,29.1759
+DZA,Algeria,North Africa,1992,6.2485
+DZA,Algeria,North Africa,1993,6.2708
+DZA,Algeria,North Africa,1994,6.2675
+DZA,Algeria,North Africa,1995,6.15
+DZA,Algeria,North Africa,1996,6.4328
+DZA,Algeria,North Africa,1997,6.4776
+DZA,Algeria,North Africa,1998,7.1939
+DZA,Algeria,North Africa,1999,6.7502
+DZA,Algeria,North Africa,2000,6.9139
+DZA,Algeria,North Africa,2001,6.7692
+DZA,Algeria,North Africa,2002,6.767
+DZA,Algeria,North Africa,2003,7.0357
+DZA,Algeria,North Africa,2004,7.2133
+DZA,Algeria,North Africa,2005,7.1949
+DZA,Algeria,North Africa,2006,6.8315
+DZA,Algeria,North Africa,2007,6.8577
+DZA,Algeria,North Africa,2008,6.7749
+DZA,Algeria,North Africa,2009,6.7364
+DZA,Algeria,North Africa,2010,6.7643
+DZA,Algeria,North Africa,2011,6.6868
+DZA,Algeria,North Africa,2012,6.8634
+DZA,Algeria,North Africa,2013,6.7061
+DZA,Algeria,North Africa,2014,6.5094
+DZA,Algeria,North Africa,2015,6.3893
+DZA,Algeria,North Africa,2016,6.3206
+DZA,Algeria,North Africa,2017,6.2986
+DZA,Algeria,North Africa,2018,6.281
+DZA,Algeria,North Africa,2019,6.2721
+DZA,Algeria,North Africa,2020,6.2681
+DZA,Algeria,North Africa,2021,6.2834
+DZA,Algeria,North Africa,2022,6.2976
+DZA,Algeria,North Africa,2023,6.3156
+DZA,Algeria,North Africa,2024,6.3349
+EGY,Egypt,North Africa,1992,4.7493
+EGY,Egypt,North Africa,1993,4.8459
+EGY,Egypt,North Africa,1994,5.156
+EGY,Egypt,North Africa,1995,5.7366
+EGY,Egypt,North Africa,1996,5.8532
+EGY,Egypt,North Africa,1997,7.3657
+EGY,Egypt,North Africa,1998,7.1417
+EGY,Egypt,North Africa,1999,7.7362
+EGY,Egypt,North Africa,2000,7.8426
+EGY,Egypt,North Africa,2001,8.0161
+EGY,Egypt,North Africa,2002,7.9798
+EGY,Egypt,North Africa,2003,8.0999
+EGY,Egypt,North Africa,2004,7.9874
+EGY,Egypt,North Africa,2005,7.797
+EGY,Egypt,North Africa,2006,8.4222
+EGY,Egypt,North Africa,2007,9.3437
+EGY,Egypt,North Africa,2008,8.4461
+EGY,Egypt,North Africa,2009,9.1564
+EGY,Egypt,North Africa,2010,9.4714
+EGY,Egypt,North Africa,2011,9.8201
+EGY,Egypt,North Africa,2012,11.2079
+EGY,Egypt,North Africa,2013,9.9738
+EGY,Egypt,North Africa,2014,9.5977
+EGY,Egypt,North Africa,2015,9.4435
+EGY,Egypt,North Africa,2016,9.2633
+EGY,Egypt,North Africa,2017,9.1771
+EGY,Egypt,North Africa,2018,9.157
+EGY,Egypt,North Africa,2019,9.2155
+EGY,Egypt,North Africa,2020,9.3271
+EGY,Egypt,North Africa,2021,9.2858
+EGY,Egypt,North Africa,2022,9.2613
+EGY,Egypt,North Africa,2023,9.2415
+EGY,Egypt,North Africa,2024,9.2285
+ETH,Ethiopia,Sub-Saharan Africa,1993,0.5924
+ETH,Ethiopia,Sub-Saharan Africa,1994,0.5722
+ETH,Ethiopia,Sub-Saharan Africa,1995,0.5535
+ETH,Ethiopia,Sub-Saharan Africa,1996,0.5363
+ETH,Ethiopia,Sub-Saharan Africa,1997,0.5203
+ETH,Ethiopia,Sub-Saharan Africa,1998,0.5192
+ETH,Ethiopia,Sub-Saharan Africa,1999,0.5044
+ETH,Ethiopia,Sub-Saharan Africa,2000,0.5033
+ETH,Ethiopia,Sub-Saharan Africa,2001,0.6433
+ETH,Ethiopia,Sub-Saharan Africa,2002,0.6751
+ETH,Ethiopia,Sub-Saharan Africa,2003,0.6075
+ETH,Ethiopia,Sub-Saharan Africa,2004,0.5551
+ETH,Ethiopia,Sub-Saharan Africa,2005,0.4939
+ETH,Ethiopia,Sub-Saharan Africa,2006,0.5029
+ETH,Ethiopia,Sub-Saharan Africa,2007,0.5004
+ETH,Ethiopia,Sub-Saharan Africa,2008,0.519
+ETH,Ethiopia,Sub-Saharan Africa,2009,0.5158
+ETH,Ethiopia,Sub-Saharan Africa,2010,0.593
+ETH,Ethiopia,Sub-Saharan Africa,2011,0.5288
+ETH,Ethiopia,Sub-Saharan Africa,2012,0.5727
+ETH,Ethiopia,Sub-Saharan Africa,2013,0.577
+ETH,Ethiopia,Sub-Saharan Africa,2014,0.5627
+ETH,Ethiopia,Sub-Saharan Africa,2015,0.5489
+ETH,Ethiopia,Sub-Saharan Africa,2016,0.5357
+ETH,Ethiopia,Sub-Saharan Africa,2017,0.5345
+ETH,Ethiopia,Sub-Saharan Africa,2018,0.5402
+ETH,Ethiopia,Sub-Saharan Africa,2019,0.5479
+ETH,Ethiopia,Sub-Saharan Africa,2020,0.5558
+ETH,Ethiopia,Sub-Saharan Africa,2021,0.5464
+ETH,Ethiopia,Sub-Saharan Africa,2022,0.5485
+ETH,Ethiopia,Sub-Saharan Africa,2023,0.5507
+ETH,Ethiopia,Sub-Saharan Africa,2024,0.5529
+GHA,Ghana,Sub-Saharan Africa,1992,1.0807
+GHA,Ghana,Sub-Saharan Africa,1993,0.8851
+GHA,Ghana,Sub-Saharan Africa,1994,0.9694
+GHA,Ghana,Sub-Saharan Africa,1995,1.0501
+GHA,Ghana,Sub-Saharan Africa,1996,1.1276
+GHA,Ghana,Sub-Saharan Africa,1997,1.1521
+GHA,Ghana,Sub-Saharan Africa,1998,1.2243
+GHA,Ghana,Sub-Saharan Africa,1999,1.7232
+GHA,Ghana,Sub-Saharan Africa,2000,1.6829
+GHA,Ghana,Sub-Saharan Africa,2001,1.5051
+GHA,Ghana,Sub-Saharan Africa,2002,2.1791
+GHA,Ghana,Sub-Saharan Africa,2003,3.0337
+GHA,Ghana,Sub-Saharan Africa,2004,3.2091
+GHA,Ghana,Sub-Saharan Africa,2005,3.4148
+GHA,Ghana,Sub-Saharan Africa,2006,3.648
+GHA,Ghana,Sub-Saharan Africa,2007,4.7656
+GHA,Ghana,Sub-Saharan Africa,2008,4.5683
+GHA,Ghana,Sub-Saharan Africa,2009,4.2306
+GHA,Ghana,Sub-Saharan Africa,2010,5.392
+GHA,Ghana,Sub-Saharan Africa,2011,6.4954
+GHA,Ghana,Sub-Saharan Africa,2012,7.1655
+GHA,Ghana,Sub-Saharan Africa,2013,7.7021
+GHA,Ghana,Sub-Saharan Africa,2014,6.4062
+GHA,Ghana,Sub-Saharan Africa,2015,5.6826
+GHA,Ghana,Sub-Saharan Africa,2016,5.9329
+GHA,Ghana,Sub-Saharan Africa,2017,6.124
+GHA,Ghana,Sub-Saharan Africa,2018,6.2974
+GHA,Ghana,Sub-Saharan Africa,2019,6.4527
+GHA,Ghana,Sub-Saharan Africa,2020,6.5377
+GHA,Ghana,Sub-Saharan Africa,2021,6.6003
+GHA,Ghana,Sub-Saharan Africa,2022,6.6951
+GHA,Ghana,Sub-Saharan Africa,2023,6.786
+GHA,Ghana,Sub-Saharan Africa,2024,6.8923
+HTI,Haiti,Central America,1992,0.7148
+HTI,Haiti,Central America,1993,0.7011
+HTI,Haiti,Central America,1994,0.9173
+HTI,Haiti,Central America,1995,1.463
+HTI,Haiti,Central America,1996,1.6571
+HTI,Haiti,Central America,1997,2.1696
+HTI,Haiti,Central America,1998,2.9836
+HTI,Haiti,Central America,1999,4.3977
+HTI,Haiti,Central America,2000,2.4704
+HTI,Haiti,Central America,2001,2.5309
+HTI,Haiti,Central America,2002,3.287
+HTI,Haiti,Central America,2003,3.7253
+HTI,Haiti,Central America,2004,2.6055
+HTI,Haiti,Central America,2005,3.3249
+HTI,Haiti,Central America,2006,3.1798
+HTI,Haiti,Central America,2007,3.499
+HTI,Haiti,Central America,2008,3.1736
+HTI,Haiti,Central America,2009,4.3764
+HTI,Haiti,Central America,2010,6.3362
+HTI,Haiti,Central America,2011,6.766
+HTI,Haiti,Central America,2012,6.5003
+HTI,Haiti,Central America,2013,6.2428
+HTI,Haiti,Central America,2014,5.8267
+HTI,Haiti,Central America,2015,6.9013
+HTI,Haiti,Central America,2016,6.8952
+HTI,Haiti,Central America,2017,6.9768
+HTI,Haiti,Central America,2018,7.0021
+HTI,Haiti,Central America,2019,7.0635
+HTI,Haiti,Central America,2020,7.1139
+HTI,Haiti,Central America,2021,7.1805
+HTI,Haiti,Central America,2022,7.2773
+HTI,Haiti,Central America,2023,7.382
+HTI,Haiti,Central America,2024,7.4932
+IDN,Indonesia,Southeast Asia,1992,2.5684
+IDN,Indonesia,Southeast Asia,1993,3.2227
+IDN,Indonesia,Southeast Asia,1994,3.7026
+IDN,Indonesia,Southeast Asia,1995,3.9184
+IDN,Indonesia,Southeast Asia,1996,4.1771
+IDN,Indonesia,Southeast Asia,1997,3.9043
+IDN,Indonesia,Southeast Asia,1998,2.6474
+IDN,Indonesia,Southeast Asia,1999,2.6403
+IDN,Indonesia,Southeast Asia,2000,3.8771
+IDN,Indonesia,Southeast Asia,2001,4.2513
+IDN,Indonesia,Southeast Asia,2002,4.4654
+IDN,Indonesia,Southeast Asia,2003,4.5377
+IDN,Indonesia,Southeast Asia,2004,4.7889
+IDN,Indonesia,Southeast Asia,2005,4.4767
+IDN,Indonesia,Southeast Asia,2006,4.9477
+IDN,Indonesia,Southeast Asia,2007,5.099
+IDN,Indonesia,Southeast Asia,2008,5.1859
+IDN,Indonesia,Southeast Asia,2009,5.2918
+IDN,Indonesia,Southeast Asia,2010,5.7073
+IDN,Indonesia,Southeast Asia,2011,6.0929
+IDN,Indonesia,Southeast Asia,2012,6.2726
+IDN,Indonesia,Southeast Asia,2013,6.5597
+IDN,Indonesia,Southeast Asia,2014,6.5502
+IDN,Indonesia,Southeast Asia,2015,6.7171
+IDN,Indonesia,Southeast Asia,2016,6.7001
+IDN,Indonesia,Southeast Asia,2017,6.7521
+IDN,Indonesia,Southeast Asia,2018,6.8024
+IDN,Indonesia,Southeast Asia,2019,6.8547
+IDN,Indonesia,Southeast Asia,2020,6.9076
+IDN,Indonesia,Southeast Asia,2021,6.9597
+IDN,Indonesia,Southeast Asia,2022,7.0132
+IDN,Indonesia,Southeast Asia,2023,7.0678
+IDN,Indonesia,Southeast Asia,2024,7.1231
+IND,India,South Asia,1992,0.5242
+IND,India,South Asia,1993,0.5787
+IND,India,South Asia,1994,0.5835
+IND,India,South Asia,1995,0.588
+IND,India,South Asia,1996,0.5922
+IND,India,South Asia,1997,0.5865
+IND,India,South Asia,1998,0.639
+IND,India,South Asia,1999,0.6887
+IND,India,South Asia,2000,0.7551
+IND,India,South Asia,2001,0.7906
+IND,India,South Asia,2002,0.9097
+IND,India,South Asia,2003,0.9861
+IND,India,South Asia,2004,1.0469
+IND,India,South Asia,2005,1.1074
+IND,India,South Asia,2006,1.1768
+IND,India,South Asia,2007,1.3345
+IND,India,South Asia,2008,1.4092
+IND,India,South Asia,2009,1.5365
+IND,India,South Asia,2010,1.5885
+IND,India,South Asia,2011,1.5922
+IND,India,South Asia,2012,1.6039
+IND,India,South Asia,2013,1.6176
+IND,India,South Asia,2014,1.7236
+IND,India,South Asia,2015,1.7841
+IND,India,South Asia,2016,1.9002
+IND,India,South Asia,2017,1.9575
+IND,India,South Asia,2018,2.001
+IND,India,South Asia,2019,2.0405
+IND,India,South Asia,2020,2.0765
+IND,India,South Asia,2021,2.1142
+IND,India,South Asia,2022,2.151
+IND,India,South Asia,2023,2.1912
+IND,India,South Asia,2024,2.2284
+IRN,Iran,Middle East,1992,8.5835
+IRN,Iran,Middle East,1993,9.4117
+IRN,Iran,Middle East,1994,9.4062
+IRN,Iran,Middle East,1995,9.6143
+IRN,Iran,Middle East,1996,9.7895
+IRN,Iran,Middle East,1997,10.2624
+IRN,Iran,Middle East,1998,10.3471
+IRN,Iran,Middle East,1999,10.2562
+IRN,Iran,Middle East,2000,11.2522
+IRN,Iran,Middle East,2001,11.8013
+IRN,Iran,Middle East,2002,12.4012
+IRN,Iran,Middle East,2003,14.2167
+IRN,Iran,Middle East,2004,14.8651
+IRN,Iran,Middle East,2005,15.5112
+IRN,Iran,Middle East,2006,16.8374
+IRN,Iran,Middle East,2007,18.4783
+IRN,Iran,Middle East,2008,19.0242
+IRN,Iran,Middle East,2009,23.9757
+IRN,Iran,Middle East,2010,22.2568
+IRN,Iran,Middle East,2011,22.8824
+IRN,Iran,Middle East,2012,22.8328
+IRN,Iran,Middle East,2013,22.2303
+IRN,Iran,Middle East,2014,22.3762
+IRN,Iran,Middle East,2015,23.0486
+IRN,Iran,Middle East,2016,22.8897
+IRN,Iran,Middle East,2017,22.4307
+IRN,Iran,Middle East,2018,22.5725
+IRN,Iran,Middle East,2019,22.7574
+IRN,Iran,Middle East,2020,22.9387
+IRN,Iran,Middle East,2021,23.1728
+IRN,Iran,Middle East,2022,23.4662
+IRN,Iran,Middle East,2023,23.6769
+IRN,Iran,Middle East,2024,23.9093
+ISR,Israel,Middle East,1992,38.4441
+ISR,Israel,Middle East,1993,39.8905
+ISR,Israel,Middle East,1994,42.2626
+ISR,Israel,Middle East,1995,40.603
+ISR,Israel,Middle East,1996,40.9025
+ISR,Israel,Middle East,1997,40.4826
+ISR,Israel,Middle East,1998,40.1513
+ISR,Israel,Middle East,1999,40.9284
+ISR,Israel,Middle East,2000,58.9719
+ISR,Israel,Middle East,2001,63.5956
+ISR,Israel,Middle East,2002,63.0362
+ISR,Israel,Middle East,2003,61.2462
+ISR,Israel,Middle East,2004,62.2932
+ISR,Israel,Middle East,2005,63.8311
+ISR,Israel,Middle East,2006,66.0504
+ISR,Israel,Middle East,2007,64.9755
+ISR,Israel,Middle East,2008,63.6386
+ISR,Israel,Middle East,2009,63.4893
+ISR,Israel,Middle East,2010,63.6842
+ISR,Israel,Middle East,2011,63.2949
+ISR,Israel,Middle East,2012,65.5324
+ISR,Israel,Middle East,2013,59.2083
+ISR,Israel,Middle East,2014,58.0794
+ISR,Israel,Middle East,2015,57.7279
+ISR,Israel,Middle East,2016,57.0378
+ISR,Israel,Middle East,2017,56.9291
+ISR,Israel,Middle East,2018,56.8675
+ISR,Israel,Middle East,2019,56.8311
+ISR,Israel,Middle East,2020,56.7858
+ISR,Israel,Middle East,2021,56.7531
+ISR,Israel,Middle East,2022,56.7429
+ISR,Israel,Middle East,2023,56.7604
+ISR,Israel,Middle East,2024,56.7962
+JPN,Japan,East Asia,1992,12.4078
+JPN,Japan,East Asia,1993,12.1513
+JPN,Japan,East Asia,1994,12.1629
+JPN,Japan,East Asia,1995,12.4365
+JPN,Japan,East Asia,1996,12.5485
+JPN,Japan,East Asia,1997,12.3072
+JPN,Japan,East Asia,1998,12.1331
+JPN,Japan,East Asia,1999,12.185
+JPN,Japan,East Asia,2000,12.201
+JPN,Japan,East Asia,2001,12.1467
+JPN,Japan,East Asia,2002,12.0244
+JPN,Japan,East Asia,2003,12.0004
+JPN,Japan,East Asia,2004,11.0941
+JPN,Japan,East Asia,2005,11.4901
+JPN,Japan,East Asia,2006,12.0001
+JPN,Japan,East Asia,2007,11.8709
+JPN,Japan,East Asia,2008,11.9574
+JPN,Japan,East Asia,2009,12.2791
+JPN,Japan,East Asia,2010,12.6613
+JPN,Japan,East Asia,2011,12.3375
+JPN,Japan,East Asia,2012,13.1213
+JPN,Japan,East Asia,2013,13.1006
+JPN,Japan,East Asia,2014,13.481
+JPN,Japan,East Asia,2015,14.0361
+JPN,Japan,East Asia,2016,14.0732
+JPN,Japan,East Asia,2017,14.2708
+JPN,Japan,East Asia,2018,14.4886
+JPN,Japan,East Asia,2019,14.5261
+JPN,Japan,East Asia,2020,14.543
+JPN,Japan,East Asia,2021,14.5512
+JPN,Japan,East Asia,2022,14.6039
+JPN,Japan,East Asia,2023,14.6389
+JPN,Japan,East Asia,2024,14.6878
+KAZ,Kazakhstan,Central Asia,1992,7.5505
+KAZ,Kazakhstan,Central Asia,1993,6.2635
+KAZ,Kazakhstan,Central Asia,1994,4.4209
+KAZ,Kazakhstan,Central Asia,1995,3.0943
+KAZ,Kazakhstan,Central Asia,1996,3.0259
+KAZ,Kazakhstan,Central Asia,1997,3.1864
+KAZ,Kazakhstan,Central Asia,1998,3.1762
+KAZ,Kazakhstan,Central Asia,1999,2.4542
+KAZ,Kazakhstan,Central Asia,2000,3.1183
+KAZ,Kazakhstan,Central Asia,2001,3.9457
+KAZ,Kazakhstan,Central Asia,2002,4.9244
+KAZ,Kazakhstan,Central Asia,2003,5.5802
+KAZ,Kazakhstan,Central Asia,2004,7.0195
+KAZ,Kazakhstan,Central Asia,2005,8.8844
+KAZ,Kazakhstan,Central Asia,2006,12.1258
+KAZ,Kazakhstan,Central Asia,2007,11.6177
+KAZ,Kazakhstan,Central Asia,2008,10.8369
+KAZ,Kazakhstan,Central Asia,2009,10.3315
+KAZ,Kazakhstan,Central Asia,2010,12.2472
+KAZ,Kazakhstan,Central Asia,2011,13.077
+KAZ,Kazakhstan,Central Asia,2012,15.1711
+KAZ,Kazakhstan,Central Asia,2013,14.4097
+KAZ,Kazakhstan,Central Asia,2014,14.6906
+KAZ,Kazakhstan,Central Asia,2015,14.8787
+KAZ,Kazakhstan,Central Asia,2016,14.0462
+KAZ,Kazakhstan,Central Asia,2017,13.9821
+KAZ,Kazakhstan,Central Asia,2018,13.9399
+KAZ,Kazakhstan,Central Asia,2019,13.9612
+KAZ,Kazakhstan,Central Asia,2020,14.0149
+KAZ,Kazakhstan,Central Asia,2021,14.1591
+KAZ,Kazakhstan,Central Asia,2022,14.2955
+KAZ,Kazakhstan,Central Asia,2023,14.4465
+KAZ,Kazakhstan,Central Asia,2024,14.6027
+KOR,South Korea,East Asia,1992,7.5501
+KOR,South Korea,East Asia,1993,7.8744
+KOR,South Korea,East Asia,1994,7.9184
+KOR,South Korea,East Asia,1995,8.6319
+KOR,South Korea,East Asia,1996,9.2565
+KOR,South Korea,East Asia,1997,8.6477
+KOR,South Korea,East Asia,1998,7.6615
+KOR,South Korea,East Asia,1999,9.4693
+KOR,South Korea,East Asia,2000,9.8653
+KOR,South Korea,East Asia,2001,10.7889
+KOR,South Korea,East Asia,2002,11.1389
+KOR,South Korea,East Asia,2003,9.7833
+KOR,South Korea,East Asia,2004,8.6474
+KOR,South Korea,East Asia,2005,11.1096
+KOR,South Korea,East Asia,2006,11.8493
+KOR,South Korea,East Asia,2007,11.6469
+KOR,South Korea,East Asia,2008,11.5193
+KOR,South Korea,East Asia,2009,12.2245
+KOR,South Korea,East Asia,2010,13.3909
+KOR,South Korea,East Asia,2011,14.3348
+KOR,South Korea,East Asia,2012,14.3508
+KOR,South Korea,East Asia,2013,14.5117
+KOR,South Korea,East Asia,2014,16.2558
+KOR,South Korea,East Asia,2015,16.6749
+KOR,South Korea,East Asia,2016,16.9365
+KOR,South Korea,East Asia,2017,16.684
+KOR,South Korea,East Asia,2018,16.8751
+KOR,South Korea,East Asia,2019,17.0016
+KOR,South Korea,East Asia,2020,17.1208
+KOR,South Korea,East Asia,2021,17.2331
+KOR,South Korea,East Asia,2022,17.3819
+KOR,South Korea,East Asia,2023,17.504
+KOR,South Korea,East Asia,2024,17.6477
+MEX,Mexico,Central America,1992,9.6901
+MEX,Mexico,Central America,1993,11.0744
+MEX,Mexico,Central America,1994,11.8492
+MEX,Mexico,Central America,1995,13.0118
+MEX,Mexico,Central America,1996,12.756
+MEX,Mexico,Central America,1997,14.4642
+MEX,Mexico,Central America,1998,16.0954
+MEX,Mexico,Central America,1999,16.9822
+MEX,Mexico,Central America,2000,17.7871
+MEX,Mexico,Central America,2001,18.7234
+MEX,Mexico,Central America,2002,20.099
+MEX,Mexico,Central America,2003,21.5735
+MEX,Mexico,Central America,2004,21.7657
+MEX,Mexico,Central America,2005,23.1804
+MEX,Mexico,Central America,2006,23.4132
+MEX,Mexico,Central America,2007,23.4372
+MEX,Mexico,Central America,2008,23.8112
+MEX,Mexico,Central America,2009,24.0458
+MEX,Mexico,Central America,2010,24.3644
+MEX,Mexico,Central America,2011,24.792
+MEX,Mexico,Central America,2012,25.0203
+MEX,Mexico,Central America,2013,25.2063
+MEX,Mexico,Central America,2014,25.6361
+MEX,Mexico,Central America,2015,26.4401
+MEX,Mexico,Central America,2016,26.5112
+MEX,Mexico,Central America,2017,26.6011
+MEX,Mexico,Central America,2018,26.6103
+MEX,Mexico,Central America,2019,26.6853
+MEX,Mexico,Central America,2020,26.7582
+MEX,Mexico,Central America,2021,26.8965
+MEX,Mexico,Central America,2022,26.9765
+MEX,Mexico,Central America,2023,27.1008
+MEX,Mexico,Central America,2024,27.2687
+MOZ,Mozambique,Sub-Saharan Africa,1992,1.7967
+MOZ,Mozambique,Sub-Saharan Africa,1993,1.7271
+MOZ,Mozambique,Sub-Saharan Africa,1994,1.833
+MOZ,Mozambique,Sub-Saharan Africa,1995,1.7143
+MOZ,Mozambique,Sub-Saharan Africa,1996,1.7159
+MOZ,Mozambique,Sub-Saharan Africa,1997,1.7733
+MOZ,Mozambique,Sub-Saharan Africa,1998,1.8294
+MOZ,Mozambique,Sub-Saharan Africa,1999,1.6338
+MOZ,Mozambique,Sub-Saharan Africa,2000,1.6863
+MOZ,Mozambique,Sub-Saharan Africa,2001,1.5921
+MOZ,Mozambique,Sub-Saharan Africa,2002,1.9102
+MOZ,Mozambique,Sub-Saharan Africa,2003,1.1923
+MOZ,Mozambique,Sub-Saharan Africa,2004,1.2864
+MOZ,Mozambique,Sub-Saharan Africa,2005,1.4579
+MOZ,Mozambique,Sub-Saharan Africa,2006,1.4574
+MOZ,Mozambique,Sub-Saharan Africa,2007,1.3381
+MOZ,Mozambique,Sub-Saharan Africa,2008,1.4542
+MOZ,Mozambique,Sub-Saharan Africa,2009,1.7118
+MOZ,Mozambique,Sub-Saharan Africa,2010,1.592
+MOZ,Mozambique,Sub-Saharan Africa,2011,1.6533
+MOZ,Mozambique,Sub-Saharan Africa,2012,1.4363
+MOZ,Mozambique,Sub-Saharan Africa,2013,1.5959
+MOZ,Mozambique,Sub-Saharan Africa,2014,1.7783
+MOZ,Mozambique,Sub-Saharan Africa,2015,1.8243
+MOZ,Mozambique,Sub-Saharan Africa,2016,1.7752
+MOZ,Mozambique,Sub-Saharan Africa,2017,1.7848
+MOZ,Mozambique,Sub-Saharan Africa,2018,1.8177
+MOZ,Mozambique,Sub-Saharan Africa,2019,1.8603
+MOZ,Mozambique,Sub-Saharan Africa,2020,1.8982
+MOZ,Mozambique,Sub-Saharan Africa,2021,1.9382
+MOZ,Mozambique,Sub-Saharan Africa,2022,1.9858
+MOZ,Mozambique,Sub-Saharan Africa,2023,2.0337
+MOZ,Mozambique,Sub-Saharan Africa,2024,2.0853
+MYS,Malaysia,Southeast Asia,1992,25.5229
+MYS,Malaysia,Southeast Asia,1993,28.6324
+MYS,Malaysia,Southeast Asia,1994,29.6585
+MYS,Malaysia,Southeast Asia,1995,29.9768
+MYS,Malaysia,Southeast Asia,1996,29.5115
+MYS,Malaysia,Southeast Asia,1997,29.2148
+MYS,Malaysia,Southeast Asia,1998,28.8897
+MYS,Malaysia,Southeast Asia,1999,29.1302
+MYS,Malaysia,Southeast Asia,2000,27.7668
+MYS,Malaysia,Southeast Asia,2001,28.6945
+MYS,Malaysia,Southeast Asia,2002,30.6172
+MYS,Malaysia,Southeast Asia,2003,30.8202
+MYS,Malaysia,Southeast Asia,2004,32.4111
+MYS,Malaysia,Southeast Asia,2005,33.4314
+MYS,Malaysia,Southeast Asia,2006,34.8139
+MYS,Malaysia,Southeast Asia,2007,35.1268
+MYS,Malaysia,Southeast Asia,2008,34.1356
+MYS,Malaysia,Southeast Asia,2009,36.1722
+MYS,Malaysia,Southeast Asia,2010,39.6195
+MYS,Malaysia,Southeast Asia,2011,40.1918
+MYS,Malaysia,Southeast Asia,2012,40.601
+MYS,Malaysia,Southeast Asia,2013,41.0353
+MYS,Malaysia,Southeast Asia,2014,41.5838
+MYS,Malaysia,Southeast Asia,2015,41.634
+MYS,Malaysia,Southeast Asia,2016,41.3221
+MYS,Malaysia,Southeast Asia,2017,41.6919
+MYS,Malaysia,Southeast Asia,2018,41.7799
+MYS,Malaysia,Southeast Asia,2019,41.9938
+MYS,Malaysia,Southeast Asia,2020,42.1394
+MYS,Malaysia,Southeast Asia,2021,42.3124
+MYS,Malaysia,Southeast Asia,2022,42.507
+MYS,Malaysia,Southeast Asia,2023,42.7196
+MYS,Malaysia,Southeast Asia,2024,42.9311
+NGA,Nigeria,Sub-Saharan Africa,1992,1.4172
+NGA,Nigeria,Sub-Saharan Africa,1993,1.4077
+NGA,Nigeria,Sub-Saharan Africa,1994,1.398
+NGA,Nigeria,Sub-Saharan Africa,1995,1.3716
+NGA,Nigeria,Sub-Saharan Africa,1996,1.3458
+NGA,Nigeria,Sub-Saharan Africa,1997,1.3203
+NGA,Nigeria,Sub-Saharan Africa,1998,1.2952
+NGA,Nigeria,Sub-Saharan Africa,1999,1.2779
+NGA,Nigeria,Sub-Saharan Africa,2000,1.1745
+NGA,Nigeria,Sub-Saharan Africa,2001,1.3827
+NGA,Nigeria,Sub-Saharan Africa,2002,1.4503
+NGA,Nigeria,Sub-Saharan Africa,2003,1.3408
+NGA,Nigeria,Sub-Saharan Africa,2004,1.365
+NGA,Nigeria,Sub-Saharan Africa,2005,1.3804
+NGA,Nigeria,Sub-Saharan Africa,2006,1.4245
+NGA,Nigeria,Sub-Saharan Africa,2007,1.4532
+NGA,Nigeria,Sub-Saharan Africa,2008,1.5141
+NGA,Nigeria,Sub-Saharan Africa,2009,1.5535
+NGA,Nigeria,Sub-Saharan Africa,2010,1.3524
+NGA,Nigeria,Sub-Saharan Africa,2011,0.7791
+NGA,Nigeria,Sub-Saharan Africa,2012,0.816
+NGA,Nigeria,Sub-Saharan Africa,2013,0.8657
+NGA,Nigeria,Sub-Saharan Africa,2014,0.8925
+NGA,Nigeria,Sub-Saharan Africa,2015,0.9177
+NGA,Nigeria,Sub-Saharan Africa,2016,0.9036
+NGA,Nigeria,Sub-Saharan Africa,2017,0.906
+NGA,Nigeria,Sub-Saharan Africa,2018,0.9081
+NGA,Nigeria,Sub-Saharan Africa,2019,0.9101
+NGA,Nigeria,Sub-Saharan Africa,2020,0.9115
+NGA,Nigeria,Sub-Saharan Africa,2021,0.9124
+NGA,Nigeria,Sub-Saharan Africa,2022,0.9127
+NGA,Nigeria,Sub-Saharan Africa,2023,0.9129
+NGA,Nigeria,Sub-Saharan Africa,2024,0.9126
+NZL,New Zealand,Oceania,1992,15.2999
+NZL,New Zealand,Oceania,1993,16.8384
+NZL,New Zealand,Oceania,1994,18.3041
+NZL,New Zealand,Oceania,1995,22.2681
+NZL,New Zealand,Oceania,1996,21.5613
+NZL,New Zealand,Oceania,1997,20.9022
+NZL,New Zealand,Oceania,1998,22.6565
+NZL,New Zealand,Oceania,1999,23.1964
+NZL,New Zealand,Oceania,2000,24.5594
+NZL,New Zealand,Oceania,2001,26.4657
+NZL,New Zealand,Oceania,2002,28.7129
+NZL,New Zealand,Oceania,2003,31.0922
+NZL,New Zealand,Oceania,2004,32.2629
+NZL,New Zealand,Oceania,2005,33.8336
+NZL,New Zealand,Oceania,2006,32.1217
+NZL,New Zealand,Oceania,2007,30.4155
+NZL,New Zealand,Oceania,2008,30.2068
+NZL,New Zealand,Oceania,2009,28.5083
+NZL,New Zealand,Oceania,2010,29.0446
+NZL,New Zealand,Oceania,2011,29.9549
+NZL,New Zealand,Oceania,2012,33.0269
+NZL,New Zealand,Oceania,2013,32.7896
+NZL,New Zealand,Oceania,2014,34.3353
+NZL,New Zealand,Oceania,2015,34.7643
+NZL,New Zealand,Oceania,2016,38.369
+NZL,New Zealand,Oceania,2017,37.8607
+NZL,New Zealand,Oceania,2018,38.1796
+NZL,New Zealand,Oceania,2019,38.3867
+NZL,New Zealand,Oceania,2020,38.5621
+NZL,New Zealand,Oceania,2021,38.6511
+NZL,New Zealand,Oceania,2022,38.7919
+NZL,New Zealand,Oceania,2023,38.7896
+NZL,New Zealand,Oceania,2024,38.8736
+PAK,Pakistan,South Asia,1992,1.34
+PAK,Pakistan,South Asia,1993,2.0305
+PAK,Pakistan,South Asia,1994,2.208
+PAK,Pakistan,South Asia,1995,2.2467
+PAK,Pakistan,South Asia,1996,2.5203
+PAK,Pakistan,South Asia,1997,2.6773
+PAK,Pakistan,South Asia,1998,1.9265
+PAK,Pakistan,South Asia,1999,2.0509
+PAK,Pakistan,South Asia,2000,2.0814
+PAK,Pakistan,South Asia,2001,2.1427
+PAK,Pakistan,South Asia,2002,2.1959
+PAK,Pakistan,South Asia,2003,2.259
+PAK,Pakistan,South Asia,2004,2.2488
+PAK,Pakistan,South Asia,2005,2.2379
+PAK,Pakistan,South Asia,2006,2.9123
+PAK,Pakistan,South Asia,2007,3.079
+PAK,Pakistan,South Asia,2008,3.2643
+PAK,Pakistan,South Asia,2009,3.4984
+PAK,Pakistan,South Asia,2010,3.6847
+PAK,Pakistan,South Asia,2011,3.9118
+PAK,Pakistan,South Asia,2012,4.172
+PAK,Pakistan,South Asia,2013,4.4147
+PAK,Pakistan,South Asia,2014,4.4322
+PAK,Pakistan,South Asia,2015,4.4344
+PAK,Pakistan,South Asia,2016,4.3674
+PAK,Pakistan,South Asia,2017,4.3664
+PAK,Pakistan,South Asia,2018,4.4842
+PAK,Pakistan,South Asia,2019,4.4402
+PAK,Pakistan,South Asia,2020,4.4693
+PAK,Pakistan,South Asia,2021,4.5002
+PAK,Pakistan,South Asia,2022,4.5411
+PAK,Pakistan,South Asia,2023,4.5856
+PAK,Pakistan,South Asia,2024,4.6311
+PER,Peru,South America,1992,12.5012
+PER,Peru,South America,1993,11.6148
+PER,Peru,South America,1994,11.9224
+PER,Peru,South America,1995,13.0689
+PER,Peru,South America,1996,14.0779
+PER,Peru,South America,1997,15.6666
+PER,Peru,South America,1998,16.5176
+PER,Peru,South America,1999,17.3857
+PER,Peru,South America,2000,18.7444
+PER,Peru,South America,2001,19.3684
+PER,Peru,South America,2002,20.4109
+PER,Peru,South America,2003,19.1107
+PER,Peru,South America,2004,18.8434
+PER,Peru,South America,2005,21.1312
+PER,Peru,South America,2006,22.5746
+PER,Peru,South America,2007,24.2295
+PER,Peru,South America,2008,27.2522
+PER,Peru,South America,2009,29.706
+PER,Peru,South America,2010,31.1871
+PER,Peru,South America,2011,32.5861
+PER,Peru,South America,2012,34.8396
+PER,Peru,South America,2013,35.4413
+PER,Peru,South America,2014,36.026
+PER,Peru,South America,2015,38.4795
+PER,Peru,South America,2016,38.3858
+PER,Peru,South America,2017,38.2438
+PER,Peru,South America,2018,38.3342
+PER,Peru,South America,2019,38.4982
+PER,Peru,South America,2020,38.6215
+PER,Peru,South America,2021,38.9916
+PER,Peru,South America,2022,39.0141
+PER,Peru,South America,2023,39.204
+PER,Peru,South America,2024,39.4112
+PHL,Philippines,Southeast Asia,1992,4.1513
+PHL,Philippines,Southeast Asia,1993,4.8188
+PHL,Philippines,Southeast Asia,1994,4.9132
+PHL,Philippines,Southeast Asia,1995,5.2924
+PHL,Philippines,Southeast Asia,1996,5.8636
+PHL,Philippines,Southeast Asia,1997,6.2528
+PHL,Philippines,Southeast Asia,1998,6.1059
+PHL,Philippines,Southeast Asia,1999,6.3215
+PHL,Philippines,Southeast Asia,2000,6.5154
+PHL,Philippines,Southeast Asia,2001,6.9202
+PHL,Philippines,Southeast Asia,2002,7.2418
+PHL,Philippines,Southeast Asia,2003,7.2015
+PHL,Philippines,Southeast Asia,2004,7.3337
+PHL,Philippines,Southeast Asia,2005,7.1919
+PHL,Philippines,Southeast Asia,2006,7.2335
+PHL,Philippines,Southeast Asia,2007,8.0813
+PHL,Philippines,Southeast Asia,2008,8.6736
+PHL,Philippines,Southeast Asia,2009,8.8248
+PHL,Philippines,Southeast Asia,2010,9.4395
+PHL,Philippines,Southeast Asia,2011,9.7404
+PHL,Philippines,Southeast Asia,2012,9.944
+PHL,Philippines,Southeast Asia,2013,10.5883
+PHL,Philippines,Southeast Asia,2014,11.282
+PHL,Philippines,Southeast Asia,2015,11.2994
+PHL,Philippines,Southeast Asia,2016,11.7477
+PHL,Philippines,Southeast Asia,2017,11.9836
+PHL,Philippines,Southeast Asia,2018,12.1604
+PHL,Philippines,Southeast Asia,2019,12.3466
+PHL,Philippines,Southeast Asia,2020,12.5337
+PHL,Philippines,Southeast Asia,2021,12.5835
+PHL,Philippines,Southeast Asia,2022,12.6596
+PHL,Philippines,Southeast Asia,2023,12.7314
+PHL,Philippines,Southeast Asia,2024,12.809
+PRY,Paraguay,South America,1992,3.9705
+PRY,Paraguay,South America,1993,4.2625
+PRY,Paraguay,South America,1994,5.8651
+PRY,Paraguay,South America,1995,6.2846
+PRY,Paraguay,South America,1996,6.1429
+PRY,Paraguay,South America,1997,6.5377
+PRY,Paraguay,South America,1998,6.7435
+PRY,Paraguay,South America,1999,7.1119
+PRY,Paraguay,South America,2000,5.8084
+PRY,Paraguay,South America,2001,6.185
+PRY,Paraguay,South America,2002,5.9107
+PRY,Paraguay,South America,2003,6.1199
+PRY,Paraguay,South America,2004,6.6342
+PRY,Paraguay,South America,2005,6.5292
+PRY,Paraguay,South America,2006,6.8811
+PRY,Paraguay,South America,2007,4.5725
+PRY,Paraguay,South America,2008,5.5299
+PRY,Paraguay,South America,2009,5.3134
+PRY,Paraguay,South America,2010,5.1015
+PRY,Paraguay,South America,2011,5.5928
+PRY,Paraguay,South America,2012,5.7939
+PRY,Paraguay,South America,2013,5.8524
+PRY,Paraguay,South America,2014,5.9092
+PRY,Paraguay,South America,2015,5.9646
+PRY,Paraguay,South America,2016,6.0189
+PRY,Paraguay,South America,2017,6.036
+PRY,Paraguay,South America,2018,6.0523
+PRY,Paraguay,South America,2019,6.0809
+PRY,Paraguay,South America,2020,6.0941
+PRY,Paraguay,South America,2021,6.1124
+PRY,Paraguay,South America,2022,6.143
+PRY,Paraguay,South America,2023,6.1802
+PRY,Paraguay,South America,2024,6.2198
+RUS,Russia,Eastern Europe,1992,8.8048
+RUS,Russia,Eastern Europe,1993,8.6332
+RUS,Russia,Eastern Europe,1994,10.2095
+RUS,Russia,Eastern Europe,1995,9.9704
+RUS,Russia,Eastern Europe,1996,8.4669
+RUS,Russia,Eastern Europe,1997,10.5625
+RUS,Russia,Eastern Europe,1998,9.1298
+RUS,Russia,Eastern Europe,1999,5.9227
+RUS,Russia,Eastern Europe,2000,8.7578
+RUS,Russia,Eastern Europe,2001,13.0307
+RUS,Russia,Eastern Europe,2002,14.1047
+RUS,Russia,Eastern Europe,2003,13.9532
+RUS,Russia,Eastern Europe,2004,14.1502
+RUS,Russia,Eastern Europe,2005,16.7731
+RUS,Russia,Eastern Europe,2006,17.9293
+RUS,Russia,Eastern Europe,2007,19.8537
+RUS,Russia,Eastern Europe,2008,21.1443
+RUS,Russia,Eastern Europe,2009,21.7339
+RUS,Russia,Eastern Europe,2010,21.6082
+RUS,Russia,Eastern Europe,2011,22.5202
+RUS,Russia,Eastern Europe,2012,25.6306
+RUS,Russia,Eastern Europe,2013,26.3814
+RUS,Russia,Eastern Europe,2014,27.391
+RUS,Russia,Eastern Europe,2015,28.3203
+RUS,Russia,Eastern Europe,2016,28.4513
+RUS,Russia,Eastern Europe,2017,28.6747
+RUS,Russia,Eastern Europe,2018,28.8609
+RUS,Russia,Eastern Europe,2019,29.0249
+RUS,Russia,Eastern Europe,2020,29.1788
+RUS,Russia,Eastern Europe,2021,29.3099
+RUS,Russia,Eastern Europe,2022,29.5275
+RUS,Russia,Eastern Europe,2023,29.7596
+RUS,Russia,Eastern Europe,2024,29.8813
+SAU,Saudi Arabia,Middle East,1992,23.9745
+SAU,Saudi Arabia,Middle East,1993,22.1346
+SAU,Saudi Arabia,Middle East,1994,20.6908
+SAU,Saudi Arabia,Middle East,1995,26.4182
+SAU,Saudi Arabia,Middle East,1996,24.9916
+SAU,Saudi Arabia,Middle East,1997,27.4533
+SAU,Saudi Arabia,Middle East,1998,30.3849
+SAU,Saudi Arabia,Middle East,1999,33.0011
+SAU,Saudi Arabia,Middle East,2000,35.4595
+SAU,Saudi Arabia,Middle East,2001,37.6264
+SAU,Saudi Arabia,Middle East,2002,33.5026
+SAU,Saudi Arabia,Middle East,2003,33.1914
+SAU,Saudi Arabia,Middle East,2004,30.363
+SAU,Saudi Arabia,Middle East,2005,34.7089
+SAU,Saudi Arabia,Middle East,2006,32.7836
+SAU,Saudi Arabia,Middle East,2007,33.839
+SAU,Saudi Arabia,Middle East,2008,35.4398
+SAU,Saudi Arabia,Middle East,2009,37.9168
+SAU,Saudi Arabia,Middle East,2010,38.7517
+SAU,Saudi Arabia,Middle East,2011,40.6858
+SAU,Saudi Arabia,Middle East,2012,40.4854
+SAU,Saudi Arabia,Middle East,2013,41.6383
+SAU,Saudi Arabia,Middle East,2014,39.4606
+SAU,Saudi Arabia,Middle East,2015,44.418
+SAU,Saudi Arabia,Middle East,2016,44.468
+SAU,Saudi Arabia,Middle East,2017,44.6652
+SAU,Saudi Arabia,Middle East,2018,44.7106
+SAU,Saudi Arabia,Middle East,2019,44.8256
+SAU,Saudi Arabia,Middle East,2020,44.9575
+SAU,Saudi Arabia,Middle East,2021,45.0909
+SAU,Saudi Arabia,Middle East,2022,45.2897
+SAU,Saudi Arabia,Middle East,2023,45.5039
+SAU,Saudi Arabia,Middle East,2024,45.7485
+SDN,Sudan,North Africa,1992,0.0008
+SDN,Sudan,North Africa,1993,0.0008
+SDN,Sudan,North Africa,1994,0.0008
+SDN,Sudan,North Africa,1995,0.0008
+SDN,Sudan,North Africa,1996,0.0009
+SDN,Sudan,North Africa,1997,0.0008
+SDN,Sudan,North Africa,1998,0.0008
+SDN,Sudan,North Africa,1999,0.0008
+SDN,Sudan,North Africa,2000,0.0007
+SDN,Sudan,North Africa,2001,0.0008
+SDN,Sudan,North Africa,2002,0.0007
+SDN,Sudan,North Africa,2003,0.0008
+SDN,Sudan,North Africa,2004,0.0009
+SDN,Sudan,North Africa,2005,0.0007
+SDN,Sudan,North Africa,2006,0.0006
+SDN,Sudan,North Africa,2007,0.0006
+SDN,Sudan,North Africa,2008,0.0006
+SDN,Sudan,North Africa,2009,0.0006
+SDN,Sudan,North Africa,2010,0.0009
+SDN,Sudan,North Africa,2011,0.0009
+SDN,Sudan,North Africa,2012,0.001
+SDN,Sudan,North Africa,2013,0.001
+SDN,Sudan,North Africa,2014,0.0009
+SDN,Sudan,North Africa,2015,0.001
+SDN,Sudan,North Africa,2016,0.0009
+SDN,Sudan,North Africa,2017,0.001
+SDN,Sudan,North Africa,2018,0.001
+SDN,Sudan,North Africa,2019,0.001
+SDN,Sudan,North Africa,2020,0.001
+SDN,Sudan,North Africa,2021,0.0011
+SDN,Sudan,North Africa,2022,0.0011
+SDN,Sudan,North Africa,2023,0.0011
+SDN,Sudan,North Africa,2024,0.0011
+THA,Thailand,Southeast Asia,1992,12.9498
+THA,Thailand,Southeast Asia,1993,13.267
+THA,Thailand,Southeast Asia,1994,12.1983
+THA,Thailand,Southeast Asia,1995,12.0568
+THA,Thailand,Southeast Asia,1996,12.5947
+THA,Thailand,Southeast Asia,1997,12.2236
+THA,Thailand,Southeast Asia,1998,12.9304
+THA,Thailand,Southeast Asia,1999,11.3312
+THA,Thailand,Southeast Asia,2000,11.117
+THA,Thailand,Southeast Asia,2001,11.7537
+THA,Thailand,Southeast Asia,2002,11.3196
+THA,Thailand,Southeast Asia,2003,9.3136
+THA,Thailand,Southeast Asia,2004,8.0594
+THA,Thailand,Southeast Asia,2005,9.3927
+THA,Thailand,Southeast Asia,2006,9.0029
+THA,Thailand,Southeast Asia,2007,10.0793
+THA,Thailand,Southeast Asia,2008,8.3427
+THA,Thailand,Southeast Asia,2009,8.4101
+THA,Thailand,Southeast Asia,2010,8.3656
+THA,Thailand,Southeast Asia,2011,8.1682
+THA,Thailand,Southeast Asia,2012,7.3504
+THA,Thailand,Southeast Asia,2013,10.1893
+THA,Thailand,Southeast Asia,2014,10.3429
+THA,Thailand,Southeast Asia,2015,10.3073
+THA,Thailand,Southeast Asia,2016,9.9174
+THA,Thailand,Southeast Asia,2017,10.0204
+THA,Thailand,Southeast Asia,2018,10.0226
+THA,Thailand,Southeast Asia,2019,10.0363
+THA,Thailand,Southeast Asia,2020,10.0458
+THA,Thailand,Southeast Asia,2021,10.0549
+THA,Thailand,Southeast Asia,2022,10.0826
+THA,Thailand,Southeast Asia,2023,10.1078
+THA,Thailand,Southeast Asia,2024,10.1372
+TUR,Turkey,Western Asia,1992,6.9535
+TUR,Turkey,Western Asia,1993,7.1229
+TUR,Turkey,Western Asia,1994,7.2864
+TUR,Turkey,Western Asia,1995,7.5335
+TUR,Turkey,Western Asia,1996,6.3056
+TUR,Turkey,Western Asia,1997,6.9212
+TUR,Turkey,Western Asia,1998,7.1439
+TUR,Turkey,Western Asia,1999,8.5463
+TUR,Turkey,Western Asia,2000,9.1562
+TUR,Turkey,Western Asia,2001,8.3499
+TUR,Turkey,Western Asia,2002,9.337
+TUR,Turkey,Western Asia,2003,11.4696
+TUR,Turkey,Western Asia,2004,11.3657
+TUR,Turkey,Western Asia,2005,11.7488
+TUR,Turkey,Western Asia,2006,11.4251
+TUR,Turkey,Western Asia,2007,13.0388
+TUR,Turkey,Western Asia,2008,12.7851
+TUR,Turkey,Western Asia,2009,14.7323
+TUR,Turkey,Western Asia,2010,16.0032
+TUR,Turkey,Western Asia,2011,16.5785
+TUR,Turkey,Western Asia,2012,16.7654
+TUR,Turkey,Western Asia,2013,16.1399
+TUR,Turkey,Western Asia,2014,16.9362
+TUR,Turkey,Western Asia,2015,17.5405
+TUR,Turkey,Western Asia,2016,17.772
+TUR,Turkey,Western Asia,2017,17.8644
+TUR,Turkey,Western Asia,2018,17.7975
+TUR,Turkey,Western Asia,2019,17.8522
+TUR,Turkey,Western Asia,2020,17.8949
+TUR,Turkey,Western Asia,2021,17.9265
+TUR,Turkey,Western Asia,2022,17.9981
+TUR,Turkey,Western Asia,2023,18.11
+TUR,Turkey,Western Asia,2024,18.2127
+TZA,Tanzania,Sub-Saharan Africa,1992,0.9705
+TZA,Tanzania,Sub-Saharan Africa,1993,1.0952
+TZA,Tanzania,Sub-Saharan Africa,1994,0.9397
+TZA,Tanzania,Sub-Saharan Africa,1995,1.03
+TZA,Tanzania,Sub-Saharan Africa,1996,0.9449
+TZA,Tanzania,Sub-Saharan Africa,1997,1.0046
+TZA,Tanzania,Sub-Saharan Africa,1998,1.0618
+TZA,Tanzania,Sub-Saharan Africa,1999,1.0889
+TZA,Tanzania,Sub-Saharan Africa,2000,1.1132
+TZA,Tanzania,Sub-Saharan Africa,2001,1.1095
+TZA,Tanzania,Sub-Saharan Africa,2002,1.1044
+TZA,Tanzania,Sub-Saharan Africa,2003,1.1935
+TZA,Tanzania,Sub-Saharan Africa,2004,1.2759
+TZA,Tanzania,Sub-Saharan Africa,2005,1.2389
+TZA,Tanzania,Sub-Saharan Africa,2006,1.5519
+TZA,Tanzania,Sub-Saharan Africa,2007,1.6743
+TZA,Tanzania,Sub-Saharan Africa,2008,1.6226
+TZA,Tanzania,Sub-Saharan Africa,2009,1.5721
+TZA,Tanzania,Sub-Saharan Africa,2010,1.5808
+TZA,Tanzania,Sub-Saharan Africa,2011,1.7928
+TZA,Tanzania,Sub-Saharan Africa,2012,1.5557
+TZA,Tanzania,Sub-Saharan Africa,2013,1.5597
+TZA,Tanzania,Sub-Saharan Africa,2014,1.5283
+TZA,Tanzania,Sub-Saharan Africa,2015,1.4977
+TZA,Tanzania,Sub-Saharan Africa,2016,1.4679
+TZA,Tanzania,Sub-Saharan Africa,2017,1.4687
+TZA,Tanzania,Sub-Saharan Africa,2018,1.4755
+TZA,Tanzania,Sub-Saharan Africa,2019,1.4807
+TZA,Tanzania,Sub-Saharan Africa,2020,1.4841
+TZA,Tanzania,Sub-Saharan Africa,2021,1.4914
+TZA,Tanzania,Sub-Saharan Africa,2022,1.5034
+TZA,Tanzania,Sub-Saharan Africa,2023,1.5269
+TZA,Tanzania,Sub-Saharan Africa,2024,1.5427
+UKR,Ukraine,Eastern Europe,1992,8.5575
+UKR,Ukraine,Eastern Europe,1993,6.2542
+UKR,Ukraine,Eastern Europe,1994,4.5678
+UKR,Ukraine,Eastern Europe,1995,4.0699
+UKR,Ukraine,Eastern Europe,1996,5.3857
+UKR,Ukraine,Eastern Europe,1997,4.251
+UKR,Ukraine,Eastern Europe,1998,4.466
+UKR,Ukraine,Eastern Europe,1999,5.2231
+UKR,Ukraine,Eastern Europe,2000,3.9355
+UKR,Ukraine,Eastern Europe,2001,5.5921
+UKR,Ukraine,Eastern Europe,2002,6.7804
+UKR,Ukraine,Eastern Europe,2003,7.7635
+UKR,Ukraine,Eastern Europe,2004,12.3241
+UKR,Ukraine,Eastern Europe,2005,12.073
+UKR,Ukraine,Eastern Europe,2006,14.117
+UKR,Ukraine,Eastern Europe,2007,15.8308
+UKR,Ukraine,Eastern Europe,2008,20.1128
+UKR,Ukraine,Eastern Europe,2009,20.6028
+UKR,Ukraine,Eastern Europe,2010,20.8011
+UKR,Ukraine,Eastern Europe,2011,19.563
+UKR,Ukraine,Eastern Europe,2012,21.6311
+UKR,Ukraine,Eastern Europe,2013,21.4324
+UKR,Ukraine,Eastern Europe,2014,22.1357
+UKR,Ukraine,Eastern Europe,2015,22.4399
+UKR,Ukraine,Eastern Europe,2016,22.2246
+UKR,Ukraine,Eastern Europe,2017,23.1832
+UKR,Ukraine,Eastern Europe,2018,23.6697
+UKR,Ukraine,Eastern Europe,2019,24.3441
+UKR,Ukraine,Eastern Europe,2020,24.6648
+UKR,Ukraine,Eastern Europe,2021,24.9634
+UKR,Ukraine,Eastern Europe,2022,25.3074
+UKR,Ukraine,Eastern Europe,2023,25.6485
+UKR,Ukraine,Eastern Europe,2024,26.0135
+URY,Uruguay,South America,1992,7.8102
+URY,Uruguay,South America,1993,9.6911
+URY,Uruguay,South America,1994,9.6202
+URY,Uruguay,South America,1995,10.3696
+URY,Uruguay,South America,1996,10.8373
+URY,Uruguay,South America,1997,11.0302
+URY,Uruguay,South America,1998,13.8998
+URY,Uruguay,South America,1999,15.4231
+URY,Uruguay,South America,2000,15.3678
+URY,Uruguay,South America,2001,14.5472
+URY,Uruguay,South America,2002,12.1643
+URY,Uruguay,South America,2003,8.2029
+URY,Uruguay,South America,2004,11.3835
+URY,Uruguay,South America,2005,14.0245
+URY,Uruguay,South America,2006,15.8509
+URY,Uruguay,South America,2007,13.1746
+URY,Uruguay,South America,2008,18.6461
+URY,Uruguay,South America,2009,17.7949
+URY,Uruguay,South America,2010,16.4295
+URY,Uruguay,South America,2011,19.4943
+URY,Uruguay,South America,2012,18.3941
+URY,Uruguay,South America,2013,9.2959
+URY,Uruguay,South America,2014,11.5806
+URY,Uruguay,South America,2015,15.8995
+URY,Uruguay,South America,2016,16.3527
+URY,Uruguay,South America,2017,16.3333
+URY,Uruguay,South America,2018,16.3651
+URY,Uruguay,South America,2019,16.4515
+URY,Uruguay,South America,2020,16.5118
+URY,Uruguay,South America,2021,16.5706
+URY,Uruguay,South America,2022,16.6512
+URY,Uruguay,South America,2023,16.7419
+URY,Uruguay,South America,2024,16.8327
+USA,United States,North America,1992,37.8023
+USA,United States,North America,1993,38.4519
+USA,United States,North America,1994,39.0428
+USA,United States,North America,1995,38.8915
+USA,United States,North America,1996,39.6387
+USA,United States,North America,1997,39.8777
+USA,United States,North America,1998,40.1828
+USA,United States,North America,1999,42.6187
+USA,United States,North America,2000,43.0463
+USA,United States,North America,2001,43.0494
+USA,United States,North America,2002,45.0746
+USA,United States,North America,2003,45.4455
+USA,United States,North America,2004,46.4241
+USA,United States,North America,2005,47.1045
+USA,United States,North America,2006,47.3528
+USA,United States,North America,2007,46.607
+USA,United States,North America,2008,46.4602
+USA,United States,North America,2009,44.3891
+USA,United States,North America,2010,45.4093
+USA,United States,North America,2011,46.3995
+USA,United States,North America,2012,44.4151
+USA,United States,North America,2013,44.2276
+USA,United States,North America,2014,44.9407
+USA,United States,North America,2015,47.6503
+USA,United States,North America,2016,48.3006
+USA,United States,North America,2017,48.8285
+USA,United States,North America,2018,47.7563
+USA,United States,North America,2019,47.8549
+USA,United States,North America,2020,48.0963
+USA,United States,North America,2021,48.2543
+USA,United States,North America,2022,48.3654
+USA,United States,North America,2023,48.4445
+USA,United States,North America,2024,48.4776
+VNM,Vietnam,Southeast Asia,1992,2.1651
+VNM,Vietnam,Southeast Asia,1993,2.0375
+VNM,Vietnam,Southeast Asia,1994,2.0237
+VNM,Vietnam,Southeast Asia,1995,2.0479
+VNM,Vietnam,Southeast Asia,1996,2.2698
+VNM,Vietnam,Southeast Asia,1997,3.2491
+VNM,Vietnam,Southeast Asia,1998,3.3646
+VNM,Vietnam,Southeast Asia,1999,3.6131
+VNM,Vietnam,Southeast Asia,2000,4.0007
+VNM,Vietnam,Southeast Asia,2001,4.1763
+VNM,Vietnam,Southeast Asia,2002,4.6193
+VNM,Vietnam,Southeast Asia,2003,4.8639
+VNM,Vietnam,Southeast Asia,2004,4.5139
+VNM,Vietnam,Southeast Asia,2005,4.1908
+VNM,Vietnam,Southeast Asia,2006,4.9085
+VNM,Vietnam,Southeast Asia,2007,6.3714
+VNM,Vietnam,Southeast Asia,2008,7.9474
+VNM,Vietnam,Southeast Asia,2009,9.1573
+VNM,Vietnam,Southeast Asia,2010,10.8658
+VNM,Vietnam,Southeast Asia,2011,15.4677
+VNM,Vietnam,Southeast Asia,2012,12.245
+VNM,Vietnam,Southeast Asia,2013,11.8934
+VNM,Vietnam,Southeast Asia,2014,12.3683
+VNM,Vietnam,Southeast Asia,2015,13.7583
+VNM,Vietnam,Southeast Asia,2016,13.2311
+VNM,Vietnam,Southeast Asia,2017,13.6936
+VNM,Vietnam,Southeast Asia,2018,14.0263
+VNM,Vietnam,Southeast Asia,2019,14.4289
+VNM,Vietnam,Southeast Asia,2020,14.7467
+VNM,Vietnam,Southeast Asia,2021,15.0787
+VNM,Vietnam,Southeast Asia,2022,15.5231
+VNM,Vietnam,Southeast Asia,2023,15.9292
+VNM,Vietnam,Southeast Asia,2024,16.3512
+ZAF,South Africa,Sub-Saharan Africa,1992,12.2049
+ZAF,South Africa,Sub-Saharan Africa,1993,12.1273
+ZAF,South Africa,Sub-Saharan Africa,1994,13.6474
+ZAF,South Africa,Sub-Saharan Africa,1995,15.0608
+ZAF,South Africa,Sub-Saharan Africa,1996,14.8021
+ZAF,South Africa,Sub-Saharan Africa,1997,15.992
+ZAF,South Africa,Sub-Saharan Africa,1998,14.6586
+ZAF,South Africa,Sub-Saharan Africa,1999,15.9155
+ZAF,South Africa,Sub-Saharan Africa,2000,17.6208
+ZAF,South Africa,Sub-Saharan Africa,2001,18.5348
+ZAF,South Africa,Sub-Saharan Africa,2002,19.1891
+ZAF,South Africa,Sub-Saharan Africa,2003,19.7091
+ZAF,South Africa,Sub-Saharan Africa,2004,20.086
+ZAF,South Africa,Sub-Saharan Africa,2005,21.2024
+ZAF,South Africa,Sub-Saharan Africa,2006,22.7234
+ZAF,South Africa,Sub-Saharan Africa,2007,24.8805
+ZAF,South Africa,Sub-Saharan Africa,2008,27.1434
+ZAF,South Africa,Sub-Saharan Africa,2009,27.7157
+ZAF,South Africa,Sub-Saharan Africa,2010,29.4233
+ZAF,South Africa,Sub-Saharan Africa,2011,30.8623
+ZAF,South Africa,Sub-Saharan Africa,2012,31.4944
+ZAF,South Africa,Sub-Saharan Africa,2013,30.7904
+ZAF,South Africa,Sub-Saharan Africa,2014,30.3774
+ZAF,South Africa,Sub-Saharan Africa,2015,31.8309
+ZAF,South Africa,Sub-Saharan Africa,2016,33.0207
+ZAF,South Africa,Sub-Saharan Africa,2017,32.786
+ZAF,South Africa,Sub-Saharan Africa,2018,32.5499
+ZAF,South Africa,Sub-Saharan Africa,2019,32.7222
+ZAF,South Africa,Sub-Saharan Africa,2020,32.874
+ZAF,South Africa,Sub-Saharan Africa,2021,32.9987
+ZAF,South Africa,Sub-Saharan Africa,2022,33.1774
+ZAF,South Africa,Sub-Saharan Africa,2023,33.3664
+ZAF,South Africa,Sub-Saharan Africa,2024,33.5755
+ZMB,Zambia,Sub-Saharan Africa,1992,2.3598
+ZMB,Zambia,Sub-Saharan Africa,1993,2.5017
+ZMB,Zambia,Sub-Saharan Africa,1994,2.3419
+ZMB,Zambia,Sub-Saharan Africa,1995,2.3775
+ZMB,Zambia,Sub-Saharan Africa,1996,2.593
+ZMB,Zambia,Sub-Saharan Africa,1997,2.7039
+ZMB,Zambia,Sub-Saharan Africa,1998,2.8063
+ZMB,Zambia,Sub-Saharan Africa,1999,2.9022
+ZMB,Zambia,Sub-Saharan Africa,2000,2.9097
+ZMB,Zambia,Sub-Saharan Africa,2001,2.9978
+ZMB,Zambia,Sub-Saharan Africa,2002,3.0018
+ZMB,Zambia,Sub-Saharan Africa,2003,2.9267
+ZMB,Zambia,Sub-Saharan Africa,2004,2.8519
+ZMB,Zambia,Sub-Saharan Africa,2005,2.8496
+ZMB,Zambia,Sub-Saharan Africa,2006,2.5587
+ZMB,Zambia,Sub-Saharan Africa,2007,2.4869
+ZMB,Zambia,Sub-Saharan Africa,2008,2.5498
+ZMB,Zambia,Sub-Saharan Africa,2009,2.6059
+ZMB,Zambia,Sub-Saharan Africa,2010,2.7189
+ZMB,Zambia,Sub-Saharan Africa,2011,2.6995
+ZMB,Zambia,Sub-Saharan Africa,2012,2.6781
+ZMB,Zambia,Sub-Saharan Africa,2013,2.7705
+ZMB,Zambia,Sub-Saharan Africa,2014,2.7428
+ZMB,Zambia,Sub-Saharan Africa,2015,2.7141
+ZMB,Zambia,Sub-Saharan Africa,2016,2.632
+ZMB,Zambia,Sub-Saharan Africa,2017,2.6136
+ZMB,Zambia,Sub-Saharan Africa,2018,2.5996
+ZMB,Zambia,Sub-Saharan Africa,2019,2.6022
+ZMB,Zambia,Sub-Saharan Africa,2020,2.6127
+ZMB,Zambia,Sub-Saharan Africa,2021,2.6264
+ZMB,Zambia,Sub-Saharan Africa,2022,2.6433
+ZMB,Zambia,Sub-Saharan Africa,2023,2.664
+ZMB,Zambia,Sub-Saharan Africa,2024,2.6915

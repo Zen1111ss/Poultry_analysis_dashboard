@@ -1,0 +1,635 @@
+Location_Code,Location_Name,Year,Meat_Type,KG_Per_Capita
+WLD,World,1992,Poultry,7.2769
+WLD,World,1993,Poultry,7.5308
+WLD,World,1994,Poultry,8.0505
+WLD,World,1995,Poultry,8.5682
+WLD,World,1996,Poultry,8.4425
+WLD,World,1997,Poultry,8.8908
+WLD,World,1998,Poultry,9.0813
+WLD,World,1999,Poultry,9.3702
+WLD,World,2000,Poultry,9.7494
+WLD,World,2001,Poultry,10.0589
+WLD,World,2002,Poultry,10.41
+WLD,World,2003,Poultry,10.4559
+WLD,World,2004,Poultry,10.5958
+WLD,World,2005,Poultry,11.0669
+WLD,World,2006,Poultry,11.2729
+WLD,World,2007,Poultry,11.8201
+WLD,World,2008,Poultry,12.1764
+WLD,World,2009,Poultry,12.3979
+WLD,World,2010,Poultry,12.8223
+WLD,World,2011,Poultry,13.147
+WLD,World,2012,Poultry,13.2395
+WLD,World,2013,Poultry,13.2273
+WLD,World,2014,Poultry,13.3132
+WLD,World,2015,Poultry,13.6669
+WLD,World,2016,Poultry,13.7868
+WLD,World,2017,Poultry,13.8601
+WLD,World,2018,Poultry,13.8416
+WLD,World,2019,Poultry,13.8883
+WLD,World,2020,Poultry,13.9243
+WLD,World,2021,Poultry,13.9612
+WLD,World,2022,Poultry,13.9988
+WLD,World,2023,Poultry,14.0396
+WLD,World,2024,Poultry,14.0766
+WLD,World,2000,Beef,6.8092
+WLD,World,2001,Beef,6.5891
+WLD,World,2002,Beef,6.7753
+WLD,World,2003,Beef,6.603
+WLD,World,2004,Beef,6.6756
+WLD,World,2005,Beef,6.6184
+WLD,World,2006,Beef,6.6975
+WLD,World,2007,Beef,6.8471
+WLD,World,2008,Beef,6.8028
+WLD,World,2009,Beef,6.7453
+WLD,World,2010,Beef,6.654
+WLD,World,2011,Beef,6.5125
+WLD,World,2012,Beef,6.492
+WLD,World,2013,Beef,6.5192
+WLD,World,2014,Beef,6.4857
+WLD,World,2015,Beef,6.4066
+WLD,World,2016,Beef,6.4532
+WLD,World,2017,Beef,6.5099
+WLD,World,2018,Beef,6.4996
+WLD,World,2019,Beef,6.4792
+WLD,World,2020,Beef,6.4719
+WLD,World,2021,Beef,6.4744
+WLD,World,2022,Beef,6.4798
+WLD,World,2023,Beef,6.4836
+WLD,World,2024,Beef,6.4769
+WLD,World,1993,Pork,10.517
+WLD,World,1994,Pork,10.796
+WLD,World,1995,Pork,10.732
+WLD,World,1996,Pork,10.5471
+WLD,World,1997,Pork,10.9613
+WLD,World,1998,Pork,11.5134
+WLD,World,1999,Pork,11.3692
+WLD,World,2000,Pork,11.48
+WLD,World,2001,Pork,11.5985
+WLD,World,2002,Pork,11.8542
+WLD,World,2003,Pork,11.6644
+WLD,World,2004,Pork,11.634
+WLD,World,2005,Pork,11.8157
+WLD,World,2006,Pork,11.9829
+WLD,World,2007,Pork,11.6944
+WLD,World,2008,Pork,12.0762
+WLD,World,2009,Pork,12.1573
+WLD,World,2010,Pork,12.3369
+WLD,World,2011,Pork,12.1072
+WLD,World,2012,Pork,12.2801
+WLD,World,2013,Pork,12.4871
+WLD,World,2014,Pork,12.5746
+WLD,World,2015,Pork,12.4668
+WLD,World,2016,Pork,12.2768
+WLD,World,2017,Pork,12.2695
+WLD,World,2018,Pork,12.2115
+WLD,World,2019,Pork,12.2291
+WLD,World,2020,Pork,12.2386
+WLD,World,2021,Pork,12.2227
+WLD,World,2022,Pork,12.1801
+WLD,World,2023,Pork,12.1833
+WLD,World,2024,Pork,12.1807
+WLD,World,1992,Sheep,1.5512
+WLD,World,1993,Sheep,1.5659
+WLD,World,1994,Sheep,1.583
+WLD,World,1995,Sheep,1.596
+WLD,World,1996,Sheep,1.52
+WLD,World,1997,Sheep,1.5576
+WLD,World,1998,Sheep,1.5864
+WLD,World,1999,Sheep,1.587
+WLD,World,2000,Sheep,1.6273
+WLD,World,2001,Sheep,1.619
+WLD,World,2002,Sheep,1.634
+WLD,World,2003,Sheep,1.5958
+WLD,World,2004,Sheep,1.6239
+WLD,World,2005,Sheep,1.6636
+WLD,World,2006,Sheep,1.6922
+WLD,World,2007,Sheep,1.7204
+WLD,World,2008,Sheep,1.6993
+WLD,World,2009,Sheep,1.694
+WLD,World,2010,Sheep,1.669
+WLD,World,2011,Sheep,1.6378
+WLD,World,2012,Sheep,1.6612
+WLD,World,2013,Sheep,1.6961
+WLD,World,2014,Sheep,1.6945
+WLD,World,2015,Sheep,1.7228
+WLD,World,2016,Sheep,1.7274
+WLD,World,2017,Sheep,1.7268
+WLD,World,2018,Sheep,1.7478
+WLD,World,2019,Sheep,1.7639
+WLD,World,2020,Sheep,1.793
+WLD,World,2021,Sheep,1.8138
+WLD,World,2022,Sheep,1.8289
+WLD,World,2023,Sheep,1.8451
+WLD,World,2024,Sheep,1.8563
+OECD,OECD Average,1992,Poultry,19.4293
+OECD,OECD Average,1993,Poultry,19.6988
+OECD,OECD Average,1994,Poultry,20.367
+OECD,OECD Average,1995,Poultry,20.7129
+OECD,OECD Average,1996,Poultry,21.2233
+OECD,OECD Average,1997,Poultry,21.5713
+OECD,OECD Average,1998,Poultry,22.1128
+OECD,OECD Average,1999,Poultry,22.8819
+OECD,OECD Average,2000,Poultry,23.5291
+OECD,OECD Average,2001,Poultry,24.2665
+OECD,OECD Average,2002,Poultry,25.2353
+OECD,OECD Average,2003,Poultry,25.2421
+OECD,OECD Average,2004,Poultry,25.4138
+OECD,OECD Average,2005,Poultry,26.1488
+OECD,OECD Average,2006,Poultry,26.1093
+OECD,OECD Average,2007,Poultry,26.4067
+OECD,OECD Average,2008,Poultry,26.3751
+OECD,OECD Average,2009,Poultry,26.2154
+OECD,OECD Average,2010,Poultry,26.8707
+OECD,OECD Average,2011,Poultry,27.3369
+OECD,OECD Average,2012,Poultry,27.2391
+OECD,OECD Average,2013,Poultry,27.2128
+OECD,OECD Average,2014,Poultry,27.9563
+OECD,OECD Average,2015,Poultry,29.2391
+OECD,OECD Average,2016,Poultry,29.8533
+OECD,OECD Average,2017,Poultry,30.1904
+OECD,OECD Average,2018,Poultry,30.0813
+OECD,OECD Average,2019,Poultry,30.2414
+OECD,OECD Average,2020,Poultry,30.3885
+OECD,OECD Average,2021,Poultry,30.4882
+OECD,OECD Average,2022,Poultry,30.5858
+OECD,OECD Average,2023,Poultry,30.6808
+OECD,OECD Average,2024,Poultry,30.7726
+OECD,OECD Average,2000,Beef,16.5818
+OECD,OECD Average,2001,Beef,15.8627
+OECD,OECD Average,2002,Beef,16.3781
+OECD,OECD Average,2003,Beef,15.9557
+OECD,OECD Average,2004,Beef,16.134
+OECD,OECD Average,2005,Beef,15.8219
+OECD,OECD Average,2006,Beef,15.8426
+OECD,OECD Average,2007,Beef,15.8942
+OECD,OECD Average,2008,Beef,15.4253
+OECD,OECD Average,2009,Beef,15.0548
+OECD,OECD Average,2010,Beef,15.1531
+OECD,OECD Average,2011,Beef,14.6692
+OECD,OECD Average,2012,Beef,14.5071
+OECD,OECD Average,2013,Beef,14.3618
+OECD,OECD Average,2014,Beef,14.1255
+OECD,OECD Average,2015,Beef,14.0968
+OECD,OECD Average,2016,Beef,14.503
+OECD,OECD Average,2017,Beef,14.5375
+OECD,OECD Average,2018,Beef,14.5575
+OECD,OECD Average,2019,Beef,14.5419
+OECD,OECD Average,2020,Beef,14.5222
+OECD,OECD Average,2021,Beef,14.4754
+OECD,OECD Average,2022,Beef,14.4673
+OECD,OECD Average,2023,Beef,14.4946
+OECD,OECD Average,2024,Beef,14.4903
+OECD,OECD Average,1992,Pork,23.2437
+OECD,OECD Average,1993,Pork,23.1591
+OECD,OECD Average,1994,Pork,23.352
+OECD,OECD Average,1995,Pork,23.2251
+OECD,OECD Average,1996,Pork,22.7811
+OECD,OECD Average,1997,Pork,22.5487
+OECD,OECD Average,1998,Pork,23.9245
+OECD,OECD Average,1999,Pork,23.6645
+OECD,OECD Average,2000,Pork,23.1803
+OECD,OECD Average,2001,Pork,23.3197
+OECD,OECD Average,2002,Pork,23.6957
+OECD,OECD Average,2003,Pork,23.7497
+OECD,OECD Average,2004,Pork,23.5018
+OECD,OECD Average,2005,Pork,23.2405
+OECD,OECD Average,2006,Pork,23.3013
+OECD,OECD Average,2007,Pork,23.9201
+OECD,OECD Average,2008,Pork,23.5483
+OECD,OECD Average,2009,Pork,23.0862
+OECD,OECD Average,2010,Pork,23.0033
+OECD,OECD Average,2011,Pork,22.6098
+OECD,OECD Average,2012,Pork,22.3288
+OECD,OECD Average,2013,Pork,22.3814
+OECD,OECD Average,2014,Pork,22.5959
+OECD,OECD Average,2015,Pork,23.4923
+OECD,OECD Average,2016,Pork,23.3013
+OECD,OECD Average,2017,Pork,23.5686
+OECD,OECD Average,2018,Pork,23.2946
+OECD,OECD Average,2019,Pork,23.3023
+OECD,OECD Average,2020,Pork,23.4493
+OECD,OECD Average,2021,Pork,23.4765
+OECD,OECD Average,2022,Pork,23.3509
+OECD,OECD Average,2023,Pork,23.4003
+OECD,OECD Average,2024,Pork,23.4733
+OECD,OECD Average,1992,Sheep,2.2231
+OECD,OECD Average,1993,Sheep,2.1698
+OECD,OECD Average,1994,Sheep,2.1464
+OECD,OECD Average,1995,Sheep,2.1024
+OECD,OECD Average,1996,Sheep,1.9852
+OECD,OECD Average,1997,Sheep,1.9867
+OECD,OECD Average,1998,Sheep,2.0172
+OECD,OECD Average,1999,Sheep,1.9844
+OECD,OECD Average,2000,Sheep,2.0151
+OECD,OECD Average,2001,Sheep,1.8985
+OECD,OECD Average,2002,Sheep,1.8526
+OECD,OECD Average,2003,Sheep,1.8244
+OECD,OECD Average,2004,Sheep,1.7827
+OECD,OECD Average,2005,Sheep,1.7982
+OECD,OECD Average,2006,Sheep,1.7838
+OECD,OECD Average,2007,Sheep,1.7637
+OECD,OECD Average,2008,Sheep,1.6604
+OECD,OECD Average,2009,Sheep,1.5414
+OECD,OECD Average,2010,Sheep,1.4117
+OECD,OECD Average,2011,Sheep,1.4051
+OECD,OECD Average,2012,Sheep,1.3664
+OECD,OECD Average,2013,Sheep,1.353
+OECD,OECD Average,2014,Sheep,1.3556
+OECD,OECD Average,2015,Sheep,1.4247
+OECD,OECD Average,2016,Sheep,1.4083
+OECD,OECD Average,2017,Sheep,1.4051
+OECD,OECD Average,2018,Sheep,1.4233
+OECD,OECD Average,2019,Sheep,1.4289
+OECD,OECD Average,2020,Sheep,1.4341
+OECD,OECD Average,2021,Sheep,1.4404
+OECD,OECD Average,2022,Sheep,1.4421
+OECD,OECD Average,2023,Sheep,1.4447
+OECD,OECD Average,2024,Sheep,1.4481
+BRICS,BRICS Nations,1992,Poultry,3.4564
+BRICS,BRICS Nations,1993,Poultry,3.9311
+BRICS,BRICS Nations,1994,Poultry,4.7472
+BRICS,BRICS Nations,1995,Poultry,5.6674
+BRICS,BRICS Nations,1996,Poultry,5.1112
+BRICS,BRICS Nations,1997,Poultry,5.8504
+BRICS,BRICS Nations,1998,Poultry,6.0802
+BRICS,BRICS Nations,1999,Poultry,6.2648
+BRICS,BRICS Nations,2000,Poultry,6.7432
+BRICS,BRICS Nations,2001,Poultry,6.9674
+BRICS,BRICS Nations,2002,Poultry,7.196
+BRICS,BRICS Nations,2003,Poultry,7.2785
+BRICS,BRICS Nations,2004,Poultry,7.3126
+BRICS,BRICS Nations,2005,Poultry,7.8953
+BRICS,BRICS Nations,2006,Poultry,8.1449
+BRICS,BRICS Nations,2007,Poultry,8.7735
+BRICS,BRICS Nations,2008,Poultry,9.2854
+BRICS,BRICS Nations,2009,Poultry,9.4562
+BRICS,BRICS Nations,2010,Poultry,9.8134
+BRICS,BRICS Nations,2011,Poultry,10.0251
+BRICS,BRICS Nations,2012,Poultry,10.3903
+BRICS,BRICS Nations,2013,Poultry,10.3184
+BRICS,BRICS Nations,2014,Poultry,10.1955
+BRICS,BRICS Nations,2015,Poultry,10.508
+BRICS,BRICS Nations,2016,Poultry,10.748
+BRICS,BRICS Nations,2017,Poultry,10.8329
+BRICS,BRICS Nations,2018,Poultry,10.8877
+BRICS,BRICS Nations,2019,Poultry,10.9722
+BRICS,BRICS Nations,2020,Poultry,11.0392
+BRICS,BRICS Nations,2021,Poultry,11.0933
+BRICS,BRICS Nations,2022,Poultry,11.1744
+BRICS,BRICS Nations,2023,Poultry,11.2565
+BRICS,BRICS Nations,2024,Poultry,11.3392
+BRICS,BRICS Nations,1992,Beef,3.7324
+BRICS,BRICS Nations,1993,Beef,3.7399
+BRICS,BRICS Nations,1994,Beef,3.9027
+BRICS,BRICS Nations,1995,Beef,4.0688
+BRICS,BRICS Nations,1996,Beef,4.164
+BRICS,BRICS Nations,1997,Beef,4.2652
+BRICS,BRICS Nations,1998,Beef,4.2725
+BRICS,BRICS Nations,1999,Beef,4.2146
+BRICS,BRICS Nations,2000,Beef,4.1936
+BRICS,BRICS Nations,2001,Beef,4.247
+BRICS,BRICS Nations,2002,Beef,4.4008
+BRICS,BRICS Nations,2003,Beef,4.2464
+BRICS,BRICS Nations,2004,Beef,4.2659
+BRICS,BRICS Nations,2005,Beef,4.2208
+BRICS,BRICS Nations,2006,Beef,4.1854
+BRICS,BRICS Nations,2007,Beef,4.3943
+BRICS,BRICS Nations,2008,Beef,4.4697
+BRICS,BRICS Nations,2009,Beef,4.5421
+BRICS,BRICS Nations,2010,Beef,4.4399
+BRICS,BRICS Nations,2011,Beef,4.3032
+BRICS,BRICS Nations,2012,Beef,4.3408
+BRICS,BRICS Nations,2013,Beef,4.3232
+BRICS,BRICS Nations,2014,Beef,4.3314
+BRICS,BRICS Nations,2015,Beef,4.3041
+BRICS,BRICS Nations,2016,Beef,4.3616
+BRICS,BRICS Nations,2017,Beef,4.4559
+BRICS,BRICS Nations,2018,Beef,4.4821
+BRICS,BRICS Nations,2019,Beef,4.4984
+BRICS,BRICS Nations,2020,Beef,4.5245
+BRICS,BRICS Nations,2021,Beef,4.5649
+BRICS,BRICS Nations,2022,Beef,4.6012
+BRICS,BRICS Nations,2023,Beef,4.6213
+BRICS,BRICS Nations,2024,Beef,4.6309
+BRICS,BRICS Nations,1993,Pork,10.3822
+BRICS,BRICS Nations,1994,Pork,11.0105
+BRICS,BRICS Nations,1995,Pork,11.0793
+BRICS,BRICS Nations,1996,Pork,10.8581
+BRICS,BRICS Nations,1997,Pork,12.0077
+BRICS,BRICS Nations,1998,Pork,12.7506
+BRICS,BRICS Nations,1999,Pork,12.6378
+BRICS,BRICS Nations,2000,Pork,13.0811
+BRICS,BRICS Nations,2001,Pork,13.3448
+BRICS,BRICS Nations,2002,Pork,13.7466
+BRICS,BRICS Nations,2003,Pork,13.2373
+BRICS,BRICS Nations,2004,Pork,13.3172
+BRICS,BRICS Nations,2005,Pork,13.8171
+BRICS,BRICS Nations,2006,Pork,14.1186
+BRICS,BRICS Nations,2007,Pork,13.1435
+BRICS,BRICS Nations,2008,Pork,14.2111
+BRICS,BRICS Nations,2009,Pork,14.6899
+BRICS,BRICS Nations,2010,Pork,15.1764
+BRICS,BRICS Nations,2011,Pork,14.8522
+BRICS,BRICS Nations,2012,Pork,15.4662
+BRICS,BRICS Nations,2013,Pork,15.9594
+BRICS,BRICS Nations,2014,Pork,16.2378
+BRICS,BRICS Nations,2015,Pork,15.7797
+BRICS,BRICS Nations,2016,Pork,15.516
+BRICS,BRICS Nations,2017,Pork,15.4992
+BRICS,BRICS Nations,2018,Pork,15.5989
+BRICS,BRICS Nations,2019,Pork,15.741
+BRICS,BRICS Nations,2020,Pork,15.8027
+BRICS,BRICS Nations,2021,Pork,15.8591
+BRICS,BRICS Nations,2022,Pork,15.9169
+BRICS,BRICS Nations,2023,Pork,16.0013
+BRICS,BRICS Nations,2024,Pork,16.0611
+BRICS,BRICS Nations,1992,Sheep,0.9067
+BRICS,BRICS Nations,1993,Sheep,0.944
+BRICS,BRICS Nations,1994,Sheep,0.9602
+BRICS,BRICS Nations,1995,Sheep,1.0305
+BRICS,BRICS Nations,1996,Sheep,1.0192
+BRICS,BRICS Nations,1997,Sheep,1.1124
+BRICS,BRICS Nations,1998,Sheep,1.1563
+BRICS,BRICS Nations,1999,Sheep,1.1941
+BRICS,BRICS Nations,2000,Sheep,1.2652
+BRICS,BRICS Nations,2001,Sheep,1.3045
+BRICS,BRICS Nations,2002,Sheep,1.3761
+BRICS,BRICS Nations,2003,Sheep,1.3197
+BRICS,BRICS Nations,2004,Sheep,1.3867
+BRICS,BRICS Nations,2005,Sheep,1.4226
+BRICS,BRICS Nations,2006,Sheep,1.4796
+BRICS,BRICS Nations,2007,Sheep,1.5345
+BRICS,BRICS Nations,2008,Sheep,1.5232
+BRICS,BRICS Nations,2009,Sheep,1.5223
+BRICS,BRICS Nations,2010,Sheep,1.5623
+BRICS,BRICS Nations,2011,Sheep,1.5348
+BRICS,BRICS Nations,2012,Sheep,1.5602
+BRICS,BRICS Nations,2013,Sheep,1.6054
+BRICS,BRICS Nations,2014,Sheep,1.602
+BRICS,BRICS Nations,2015,Sheep,1.651
+BRICS,BRICS Nations,2016,Sheep,1.6915
+BRICS,BRICS Nations,2017,Sheep,1.6903
+BRICS,BRICS Nations,2018,Sheep,1.7192
+BRICS,BRICS Nations,2019,Sheep,1.739
+BRICS,BRICS Nations,2020,Sheep,1.7921
+BRICS,BRICS Nations,2021,Sheep,1.8252
+BRICS,BRICS Nations,2022,Sheep,1.846
+BRICS,BRICS Nations,2023,Sheep,1.8691
+BRICS,BRICS Nations,2024,Sheep,1.8792
+SSA,Sub-Saharan Africa,1992,Poultry,1.5173
+SSA,Sub-Saharan Africa,1993,Poultry,1.3211
+SSA,Sub-Saharan Africa,1994,Poultry,1.293
+SSA,Sub-Saharan Africa,1995,Poultry,1.3095
+SSA,Sub-Saharan Africa,1996,Poultry,1.2914
+SSA,Sub-Saharan Africa,1997,Poultry,1.3547
+SSA,Sub-Saharan Africa,1998,Poultry,1.3707
+SSA,Sub-Saharan Africa,1999,Poultry,1.3805
+SSA,Sub-Saharan Africa,2000,Poultry,1.4888
+SSA,Sub-Saharan Africa,2001,Poultry,1.5957
+SSA,Sub-Saharan Africa,2002,Poultry,1.6902
+SSA,Sub-Saharan Africa,2003,Poultry,1.7368
+SSA,Sub-Saharan Africa,2004,Poultry,1.7857
+SSA,Sub-Saharan Africa,2005,Poultry,1.7799
+SSA,Sub-Saharan Africa,2006,Poultry,1.7656
+SSA,Sub-Saharan Africa,2007,Poultry,1.9189
+SSA,Sub-Saharan Africa,2008,Poultry,2.0305
+SSA,Sub-Saharan Africa,2009,Poultry,2.0598
+SSA,Sub-Saharan Africa,2010,Poultry,2.2535
+SSA,Sub-Saharan Africa,2011,Poultry,2.3115
+SSA,Sub-Saharan Africa,2012,Poultry,2.3951
+SSA,Sub-Saharan Africa,2013,Poultry,2.39
+SSA,Sub-Saharan Africa,2014,Poultry,2.4326
+SSA,Sub-Saharan Africa,2015,Poultry,2.2495
+SSA,Sub-Saharan Africa,2016,Poultry,2.1355
+SSA,Sub-Saharan Africa,2017,Poultry,2.1317
+SSA,Sub-Saharan Africa,2018,Poultry,2.1213
+SSA,Sub-Saharan Africa,2019,Poultry,2.1157
+SSA,Sub-Saharan Africa,2020,Poultry,2.1062
+SSA,Sub-Saharan Africa,2021,Poultry,2.1205
+SSA,Sub-Saharan Africa,2022,Poultry,2.1194
+SSA,Sub-Saharan Africa,2023,Poultry,2.1133
+SSA,Sub-Saharan Africa,2024,Poultry,2.1143
+SSA,Sub-Saharan Africa,1992,Beef,3.8212
+SSA,Sub-Saharan Africa,1993,Beef,3.2637
+SSA,Sub-Saharan Africa,1994,Beef,3.1331
+SSA,Sub-Saharan Africa,1995,Beef,3.0915
+SSA,Sub-Saharan Africa,1996,Beef,3.1293
+SSA,Sub-Saharan Africa,1997,Beef,3.1368
+SSA,Sub-Saharan Africa,1998,Beef,3.1361
+SSA,Sub-Saharan Africa,1999,Beef,3.1932
+SSA,Sub-Saharan Africa,2000,Beef,3.2167
+SSA,Sub-Saharan Africa,2001,Beef,3.2342
+SSA,Sub-Saharan Africa,2002,Beef,3.4076
+SSA,Sub-Saharan Africa,2003,Beef,3.3217
+SSA,Sub-Saharan Africa,2004,Beef,3.2768
+SSA,Sub-Saharan Africa,2005,Beef,3.3876
+SSA,Sub-Saharan Africa,2006,Beef,3.3704
+SSA,Sub-Saharan Africa,2007,Beef,3.4399
+SSA,Sub-Saharan Africa,2008,Beef,3.4594
+SSA,Sub-Saharan Africa,2009,Beef,3.3826
+SSA,Sub-Saharan Africa,2010,Beef,3.2565
+SSA,Sub-Saharan Africa,2011,Beef,3.2811
+SSA,Sub-Saharan Africa,2012,Beef,3.2122
+SSA,Sub-Saharan Africa,2013,Beef,3.2542
+SSA,Sub-Saharan Africa,2014,Beef,3.2283
+SSA,Sub-Saharan Africa,2015,Beef,3.1295
+SSA,Sub-Saharan Africa,2016,Beef,3.0293
+SSA,Sub-Saharan Africa,2017,Beef,3.0276
+SSA,Sub-Saharan Africa,2018,Beef,2.9854
+SSA,Sub-Saharan Africa,2019,Beef,2.9536
+SSA,Sub-Saharan Africa,2020,Beef,2.9456
+SSA,Sub-Saharan Africa,2021,Beef,2.9637
+SSA,Sub-Saharan Africa,2022,Beef,2.9839
+SSA,Sub-Saharan Africa,2023,Beef,2.9881
+SSA,Sub-Saharan Africa,2024,Beef,2.9885
+SSA,Sub-Saharan Africa,1992,Pork,0.8495
+SSA,Sub-Saharan Africa,1993,Pork,0.7449
+SSA,Sub-Saharan Africa,1994,Pork,0.7391
+SSA,Sub-Saharan Africa,1995,Pork,0.769
+SSA,Sub-Saharan Africa,1996,Pork,0.7705
+SSA,Sub-Saharan Africa,1997,Pork,0.7784
+SSA,Sub-Saharan Africa,1998,Pork,0.7616
+SSA,Sub-Saharan Africa,1999,Pork,0.7439
+SSA,Sub-Saharan Africa,2000,Pork,0.8827
+SSA,Sub-Saharan Africa,2001,Pork,0.9089
+SSA,Sub-Saharan Africa,2002,Pork,0.8987
+SSA,Sub-Saharan Africa,2003,Pork,0.8733
+SSA,Sub-Saharan Africa,2004,Pork,0.8955
+SSA,Sub-Saharan Africa,2005,Pork,0.9429
+SSA,Sub-Saharan Africa,2006,Pork,0.9476
+SSA,Sub-Saharan Africa,2007,Pork,0.9842
+SSA,Sub-Saharan Africa,2008,Pork,0.996
+SSA,Sub-Saharan Africa,2009,Pork,1.0209
+SSA,Sub-Saharan Africa,2010,Pork,1.0228
+SSA,Sub-Saharan Africa,2011,Pork,1.0865
+SSA,Sub-Saharan Africa,2012,Pork,1.1397
+SSA,Sub-Saharan Africa,2013,Pork,1.1745
+SSA,Sub-Saharan Africa,2014,Pork,1.1728
+SSA,Sub-Saharan Africa,2015,Pork,1.1262
+SSA,Sub-Saharan Africa,2016,Pork,1.087
+SSA,Sub-Saharan Africa,2017,Pork,1.0805
+SSA,Sub-Saharan Africa,2018,Pork,1.0699
+SSA,Sub-Saharan Africa,2019,Pork,1.0635
+SSA,Sub-Saharan Africa,2020,Pork,1.063
+SSA,Sub-Saharan Africa,2021,Pork,1.0632
+SSA,Sub-Saharan Africa,2022,Pork,1.0584
+SSA,Sub-Saharan Africa,2023,Pork,1.0556
+SSA,Sub-Saharan Africa,2024,Pork,1.0567
+SSA,Sub-Saharan Africa,1992,Sheep,1.8302
+SSA,Sub-Saharan Africa,1993,Sheep,1.662
+SSA,Sub-Saharan Africa,1994,Sheep,1.729
+SSA,Sub-Saharan Africa,1995,Sheep,1.7739
+SSA,Sub-Saharan Africa,1996,Sheep,1.7826
+SSA,Sub-Saharan Africa,1997,Sheep,1.851
+SSA,Sub-Saharan Africa,1998,Sheep,1.891
+SSA,Sub-Saharan Africa,1999,Sheep,1.8928
+SSA,Sub-Saharan Africa,2000,Sheep,1.9085
+SSA,Sub-Saharan Africa,2001,Sheep,1.9617
+SSA,Sub-Saharan Africa,2002,Sheep,1.953
+SSA,Sub-Saharan Africa,2003,Sheep,1.9562
+SSA,Sub-Saharan Africa,2004,Sheep,1.965
+SSA,Sub-Saharan Africa,2005,Sheep,2.0108
+SSA,Sub-Saharan Africa,2006,Sheep,2.2219
+SSA,Sub-Saharan Africa,2007,Sheep,2.2243
+SSA,Sub-Saharan Africa,2008,Sheep,2.2394
+SSA,Sub-Saharan Africa,2009,Sheep,2.2091
+SSA,Sub-Saharan Africa,2010,Sheep,2.1905
+SSA,Sub-Saharan Africa,2011,Sheep,1.9171
+SSA,Sub-Saharan Africa,2012,Sheep,2.0065
+SSA,Sub-Saharan Africa,2013,Sheep,2.0936
+SSA,Sub-Saharan Africa,2014,Sheep,2.0726
+SSA,Sub-Saharan Africa,2015,Sheep,2.0377
+SSA,Sub-Saharan Africa,2016,Sheep,1.9683
+SSA,Sub-Saharan Africa,2017,Sheep,1.9553
+SSA,Sub-Saharan Africa,2018,Sheep,1.9586
+SSA,Sub-Saharan Africa,2019,Sheep,1.9703
+SSA,Sub-Saharan Africa,2020,Sheep,1.9769
+SSA,Sub-Saharan Africa,2021,Sheep,1.9796
+SSA,Sub-Saharan Africa,2022,Sheep,1.982
+SSA,Sub-Saharan Africa,2023,Sheep,1.9851
+SSA,Sub-Saharan Africa,2024,Sheep,1.9888
+EU28,European Union,1992,Poultry,15.0597
+EU28,European Union,1993,Poultry,14.9073
+EU28,European Union,1994,Poultry,15.7211
+EU28,European Union,1995,Poultry,16.1218
+EU28,European Union,1996,Poultry,16.9281
+EU28,European Union,1997,Poultry,17.1993
+EU28,European Union,1998,Poultry,17.8667
+EU28,European Union,1999,Poultry,17.5908
+EU28,European Union,2000,Poultry,18.0729
+EU28,European Union,2001,Poultry,19.4864
+EU28,European Union,2002,Poultry,20.0552
+EU28,European Union,2003,Poultry,19.3599
+EU28,European Union,2004,Poultry,19.2871
+EU28,European Union,2005,Poultry,19.8424
+EU28,European Union,2006,Poultry,19.0966
+EU28,European Union,2007,Poultry,19.9998
+EU28,European Union,2008,Poultry,19.9655
+EU28,European Union,2009,Poultry,20.3578
+EU28,European Union,2010,Poultry,20.6242
+EU28,European Union,2011,Poultry,20.8198
+EU28,European Union,2012,Poultry,21.3643
+EU28,European Union,2013,Poultry,21.4354
+EU28,European Union,2014,Poultry,22.2513
+EU28,European Union,2015,Poultry,23.1299
+EU28,European Union,2016,Poultry,23.8917
+EU28,European Union,2017,Poultry,24.2394
+EU28,European Union,2018,Poultry,24.4837
+EU28,European Union,2019,Poultry,24.6732
+EU28,European Union,2020,Poultry,24.7614
+EU28,European Union,2021,Poultry,24.7663
+EU28,European Union,2022,Poultry,24.7806
+EU28,European Union,2023,Poultry,24.7906
+EU28,European Union,2024,Poultry,24.8013
+EU28,European Union,2000,Beef,12.6774
+EU28,European Union,2001,Beef,12.0095
+EU28,European Union,2002,Beef,12.535
+EU28,European Union,2003,Beef,12.3142
+EU28,European Union,2004,Beef,12.5204
+EU28,European Union,2005,Beef,12.2868
+EU28,European Union,2006,Beef,12.2942
+EU28,European Union,2007,Beef,12.2199
+EU28,European Union,2008,Beef,11.7594
+EU28,European Union,2009,Beef,11.6076
+EU28,European Union,2010,Beef,11.6489
+EU28,European Union,2011,Beef,11.4173
+EU28,European Union,2012,Beef,10.917
+EU28,European Union,2013,Beef,10.4559
+EU28,European Union,2014,Beef,10.6134
+EU28,European Union,2015,Beef,10.8162
+EU28,European Union,2016,Beef,11.0698
+EU28,European Union,2017,Beef,10.9858
+EU28,European Union,2018,Beef,10.7136
+EU28,European Union,2019,Beef,10.6311
+EU28,European Union,2020,Beef,10.5612
+EU28,European Union,2021,Beef,10.4698
+EU28,European Union,2022,Beef,10.4537
+EU28,European Union,2023,Beef,10.4493
+EU28,European Union,2024,Beef,10.4149
+EU28,European Union,1992,Pork,32.4458
+EU28,European Union,1993,Pork,32.611
+EU28,European Union,1994,Pork,32.7688
+EU28,European Union,1995,Pork,32.7234
+EU28,European Union,1996,Pork,32.5835
+EU28,European Union,1997,Pork,32.5303
+EU28,European Union,1998,Pork,34.7377
+EU28,European Union,1999,Pork,33.5228
+EU28,European Union,2000,Pork,32.7399
+EU28,European Union,2001,Pork,33.1808
+EU28,European Union,2002,Pork,33.5859
+EU28,European Union,2003,Pork,33.3632
+EU28,European Union,2004,Pork,32.7304
+EU28,European Union,2005,Pork,32.7396
+EU28,European Union,2006,Pork,32.9394
+EU28,European Union,2007,Pork,33.7873
+EU28,European Union,2008,Pork,33.2075
+EU28,European Union,2009,Pork,32.0038
+EU28,European Union,2010,Pork,32.4691
+EU28,European Union,2011,Pork,32.3456
+EU28,European Union,2012,Pork,31.5684
+EU28,European Union,2013,Pork,31.2123
+EU28,European Union,2014,Pork,31.8525
+EU28,European Union,2015,Pork,32.7138
+EU28,European Union,2016,Pork,32.2584
+EU28,European Union,2017,Pork,32.4806
+EU28,European Union,2018,Pork,32.0063
+EU28,European Union,2019,Pork,31.8356
+EU28,European Union,2020,Pork,32.1772
+EU28,European Union,2021,Pork,32.1778
+EU28,European Union,2022,Pork,31.98
+EU28,European Union,2023,Pork,32.0681
+EU28,European Union,2024,Pork,32.2093
+EU28,European Union,1992,Sheep,2.8181
+EU28,European Union,1993,Sheep,2.8293
+EU28,European Union,1994,Sheep,2.7414
+EU28,European Union,1995,Sheep,2.7383
+EU28,European Union,1996,Sheep,2.7286
+EU28,European Union,1997,Sheep,2.6422
+EU28,European Union,1998,Sheep,2.7004
+EU28,European Union,1999,Sheep,2.695
+EU28,European Union,2000,Sheep,2.691
+EU28,European Union,2001,Sheep,2.4856
+EU28,European Union,2002,Sheep,2.5075
+EU28,European Union,2003,Sheep,2.4854
+EU28,European Union,2004,Sheep,2.4926
+EU28,European Union,2005,Sheep,2.512
+EU28,European Union,2006,Sheep,2.4796
+EU28,European Union,2007,Sheep,2.4213
+EU28,European Union,2008,Sheep,2.278
+EU28,European Union,2009,Sheep,2.1956
+EU28,European Union,2010,Sheep,2.0412
+EU28,European Union,2011,Sheep,2.0094
+EU28,European Union,2012,Sheep,1.8655
+EU28,European Union,2013,Sheep,1.8286
+EU28,European Union,2014,Sheep,1.8089
+EU28,European Union,2015,Sheep,1.9194
+EU28,European Union,2016,Sheep,1.9414
+EU28,European Union,2017,Sheep,1.936
+EU28,European Union,2018,Sheep,1.9536
+EU28,European Union,2019,Sheep,1.9797
+EU28,European Union,2020,Sheep,1.9943
+EU28,European Union,2021,Sheep,2.0066
+EU28,European Union,2022,Sheep,2.0123
+EU28,European Union,2023,Sheep,2.0187
+EU28,European Union,2024,Sheep,2.0263
